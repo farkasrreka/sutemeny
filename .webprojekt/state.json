@@ -1,6 +1,12 @@
 {
-  "phase": "scaffold_complete",
+  "phase": "prototypes_complete",
   "is_redesign": false,
   "source_url": null,
-  "direction_count": 3
+  "direction_count": 3,
+  "entrypoint": "index.html",
+  "prototype_files": [
+    "koncepcio-1-vasarnapi-asztal.html",
+    "koncepcio-2-zsalyas-muhely.html",
+    "koncepcio-3-edes-szalon.html"
+  ]
 }

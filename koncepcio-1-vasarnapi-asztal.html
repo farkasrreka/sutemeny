@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Kézműves sütemények, sütiboxok és rendezvényes desszertek Aggtelek és Miskolc környékére. DEMO látványterv.">
+  <title>Vasárnapi asztal | Vaj &amp; Morzsa, látványterv</title>
+  <style>
+    :root {
+      --color-brand-primary: #674533;
+      --color-brand-secondary: #D7C0A0;
+      --color-brand-accent: #9C6F45;
+      --color-brand-bg: #FAF6EE;
+      --color-brand-surface: #EEE2CE;
+      --color-brand-text: #382A23;
+      --color-brand-muted: #746154;
+      --font-heading: 'DM Serif Display', Georgia, serif;
+      --font-body: 'DM Sans', Arial, sans-serif;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--color-brand-bg); color:var(--color-brand-text); font-family:var(--font-body); font-size:16px; line-height:1.65; }
+    h1,h2,h3,h4,h5,h6 { font-family:var(--font-heading); }
+    img { display:block; max-width:100%; }
+    button,input,select,textarea { font:inherit; }
+    a,button,input,select,textarea { -webkit-tap-highlight-color:transparent; }
+    :focus-visible { outline:3px solid var(--color-brand-primary); outline-offset:5px; }
+    [hidden] { display:none!important; }
+    @media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} *,*::before,*::after {animation:none!important;transition:none!important;} }
+    @font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/dm-serif-display-0.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/dm-sans-0.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/dm-sans-1.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/dm-sans-2.ttf) format('truetype');
+}
+  </style>
+  <style>
+    :root { --paper:var(--color-brand-bg); --ink:var(--color-brand-text); --cocoa:var(--color-brand-primary); --muted:var(--color-brand-muted); --rule:#cbbba6; --page:min(1320px,89vw); }
+    html {scroll-padding-top:20px;}
+    body {background-color:var(--paper);}
+    h1,h2,h3,p,figure,ol,ul {margin:0;}
+    h1,h2,h3 {font-weight:400;color:inherit;}
+    button {color:inherit;cursor:pointer;}
+    button,a {touch-action:manipulation;}
+    a {color:inherit;text-decoration:none;}
+    .wrap {width:var(--page);margin-inline:auto;}
+    .icons {position:absolute;width:0;height:0;overflow:hidden;}
+    .icon {width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;}
+    .skip {position:fixed;top:8px;left:10px;padding:12px 20px;z-index:9;background:var(--ink);color:var(--paper);translate:0 -160%;}
+    .skip:focus {translate:0 0;}
+    .demo-strip {background:#eadcc7;color:#5b4534;font-size:.77rem;line-height:1.4;text-align:center;padding:7px 16px;letter-spacing:.012em;}
+    .demo-strip strong {font-weight:600;}
+    .demo-strip a {display:inline-block;margin-right:10px;text-decoration:underline;text-underline-offset:2px;}
+    .site-head {border-bottom:1px solid var(--rule);position:relative;z-index:3;}
+    .nav-row {display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:83px;}
+    .brand {display:inline-flex;gap:12px;align-items:center;font:400 clamp(1.8rem,2.8vw,2.5rem)/1 var(--font-heading);letter-spacing:-.055em;white-space:nowrap;}
+    .brand-icon {width:38px;height:38px;color:var(--cocoa);}
+    .nav-links {display:flex;align-items:center;gap:clamp(16px,2.3vw,39px);}
+    .nav-links a {font-size:.93rem;font-weight:500;padding:10px 0;}
+    .nav-links a:hover,.footer-links button:hover,.footer-links a:hover {text-decoration:underline;text-underline-offset:4px;}
+    .menu-btn {display:none;align-items:center;gap:10px;border:1px solid var(--rule);border-radius:3px;background:transparent;padding:8px 12px;font-weight:500;}
+    .hero {display:grid;grid-template-columns:minmax(0,48fr) minmax(0,52fr);gap:clamp(30px,4vw,70px);align-items:center;padding-block:clamp(40px,4.4vw,72px) clamp(55px,5.6vw,88px);}
+    .region {display:flex;align-items:center;gap:7px;font-weight:500;font-size:.88rem;color:var(--cocoa);}
+    .region .icon {width:16px;height:16px;}
+    h1 {font-size:clamp(4.25rem,7.25vw,7.9rem);letter-spacing:-.058em;line-height:.96;margin:23px 0 24px;}
+    .intro {font-size:clamp(1.02rem,1.26vw,1.18rem);line-height:1.6;max-width:39ch;color:#614d40;}
+    .actions {display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;margin-top:29px;}
+    .button {display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 16px;min-height:46px;background:var(--cocoa);border:1px solid var(--cocoa);border-radius:3px;color:#fffaf2;font-weight:500;font-size:.94rem;line-height:1.3;text-align:center;transition:background-color .16s ease,color .16s ease;}
+    .button:hover {background:#4d3225;}
+    .button .icon {width:18px;height:18px;}
+    .photo-sheet {position:relative;isolation:isolate;margin:0 4px 5px 0;}
+    .photo-sheet::before {content:"";position:absolute;inset:9px -7px -7px 8px;background:#e5d4b9;z-index:-1;transform:rotate(1.1deg);}
+    .photo-sheet img {width:100%;height:clamp(360px,34vw,500px);object-fit:cover;object-position:50% 65%;border-radius:2px;}
+    .photo-sheet::after {content:"";position:absolute;bottom:0;right:0;width:24px;height:24px;background:linear-gradient(135deg,#f2e6ce 49%,#aa9478 50%,#d4bfa0 52%);clip-path:polygon(100% 0,100% 100%,0 100%);pointer-events:none;}
+    .photo-sheet figcaption {position:absolute;left:13px;bottom:13px;background:#fbf5e9ed;color:var(--cocoa);font-size:.74rem;line-height:1.4;padding:3px 9px;border-radius:1px;}
+    h2 {font-size:clamp(2.55rem,4.45vw,4.7rem);line-height:1.07;letter-spacing:-.045em;}
+    h3 {font-size:clamp(1.75rem,2.5vw,2.8rem);line-height:1.13;letter-spacing:-.035em;}
+    .offer-section {background:#ede2d0;border-top:1px solid #d8c9b4;padding:clamp(50px,5.4vw,86px) 0;}
+    .offer-section h2 {margin-bottom:clamp(27px,3.4vw,52px);}
+    .offers {display:grid;grid-template-columns:1fr 1fr;}
+    .offer {display:grid;grid-template-columns:76px 1fr;gap:20px;align-content:start;padding-top:2px;}
+    .offer:first-child {padding-right:clamp(18px,3.8vw,66px);}
+    .offer+.offer {padding-left:clamp(25px,4.3vw,70px);border-left:1px solid #c5b197;}
+    .ink-drawing {width:76px;height:76px;fill:none;stroke:var(--cocoa);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+    .offer p {max-width:37ch;margin:12px 0;color:#5e4c3e;}
+    .text-action {padding:6px 0 3px;display:inline-flex;align-items:center;gap:8px;border:0;border-bottom:1px solid currentColor;background:transparent;color:var(--cocoa);font-weight:600;font-size:.95rem;line-height:1.5;text-align:left;}
+    .text-action .icon {width:17px;height:17px;transition:transform .18s;}
+    .text-action:hover .icon {transform:translateX(3px);}
+    .gallery {padding-block:clamp(62px,7.6vw,120px);}
+    .gallery-intro {color:var(--muted);margin:14px 0 clamp(24px,3.2vw,48px);}
+    .catalogue {display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:clamp(30px,6vw,92px);align-items:start;}
+    .filters {border-top:1px solid var(--rule);}
+    .filter {display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:14px 2px;border:0;border-bottom:1px solid var(--rule);background:transparent;color:var(--muted);font:400 clamp(1.35rem,2vw,2rem)/1.25 var(--font-heading);text-align:left;}
+    .filter .icon {width:17px;height:17px;opacity:0;}
+    .filter[aria-pressed=true],.filter:hover {color:var(--ink);}
+    .filter[aria-pressed=true] .icon {opacity:1;}
+    .gallery-preview {min-width:0;}
+    .gallery-image {background:var(--color-brand-surface);width:100%;height:auto;aspect-ratio:2.05;object-fit:cover;border-radius:2px;}
+    .gallery-preview img {object-position:center 70%;}
+    .gallery-preview figcaption {margin-top:11px;font-size:.9rem;color:var(--muted);}
+    .illustrated {display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(0deg,transparent 0 24px,#c9b89d66 24px 25px),#eee3d2;}
+    .illustrated .ink-drawing {width:33%;height:70%;}
+    .invitation {background:#5a3e30;color:var(--paper);position:relative;}
+    .invitation::before {content:"";display:block;position:absolute;inset:-5px 0 auto;height:6px;background:linear-gradient(135deg,transparent 50%,#5a3e30 50%) 0 0/12px 6px repeat-x,linear-gradient(225deg,transparent 50%,#5a3e30 50%) 0 0/12px 6px repeat-x;}
+    .invitation-inner {display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:6vw;align-items:center;padding-block:clamp(50px,6vw,95px);}
+    .invitation-inner p {font:400 clamp(1.3rem,2vw,1.9rem)/1.55 var(--font-heading);color:#f1e3d2;max-width:41ch;}
+    .steps {padding-block:clamp(62px,7.5vw,118px);}
+    .step-list {list-style:none;padding:0;margin:clamp(28px,3.3vw,54px) 0 30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,50px);counter-reset:steps;}
+    .step-list li {border-top:1px solid var(--rule);padding:17px 0;counter-increment:steps;}
+    .step-list li::before {content:counter(steps,decimal-leading-zero);display:block;font:400 1.4rem/1.2 var(--font-heading);color:var(--cocoa);margin-bottom:13px;}
+    .step-list h3 {font-size:clamp(1.55rem,2.05vw,2rem);}
+    .step-list p {margin-top:10px;color:var(--muted);max-width:36ch;}
+    details {border-block:1px solid var(--rule);}
+    summary {display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px 2px;cursor:pointer;list-style:none;font-weight:600;color:var(--cocoa);}
+    summary::-webkit-details-marker {display:none;}
+    summary::after {content:"+";font-size:1.6rem;font-weight:400;line-height:1;}
+    details[open] summary::after {content:"−";}
+    .details-body {padding:0 2px 22px;max-width:76ch;}
+    .details-body p+p {margin-top:10px;}
+    .closing {background:#ecdfc9;padding:clamp(36px,4.5vw,72px) 0;}
+    .closing-inner {display:flex;align-items:center;justify-content:space-between;gap:25px;}
+    .closing .actions {margin:0;flex-shrink:0;}
+    footer {padding-block:38px 32px;}
+    .footer-main {display:flex;justify-content:space-between;align-items:center;gap:24px;}
+    footer .brand {font-size:1.8rem;}
+    footer .brand-icon {width:29px;height:29px;}
+    .footer-links {display:flex;flex-wrap:wrap;align-items:center;gap:8px 23px;}
+    .footer-links button,.footer-links a {padding:4px 0;border:0;background:transparent;font-size:.9rem;}
+    .footnote {margin-top:21px;padding-top:17px;border-top:1px solid var(--rule);font-size:.85rem;color:var(--muted);}
+    dialog {inset:0;margin:auto;width:min(520px,calc(100% - 32px));max-height:85dvh;padding:clamp(24px,4vw,42px);border:1px solid var(--rule);border-radius:4px;background:var(--paper);color:var(--ink);box-shadow:0 15px 65px #36291e36;}
+    dialog::backdrop {background:#35281f97;}
+    body:has(dialog[open]) {overflow:hidden;}
+    dialog h2 {font-size:clamp(2rem,4.1vw,3rem);padding-right:20px;}
+    dialog p {margin-top:16px;}
+    .dialog-tag {color:var(--muted);font-size:.83rem;margin:0 0 12px;}
+    .dialog-close {position:absolute;right:10px;top:10px;display:grid;place-items:center;width:42px;height:42px;border:0;background:transparent;border-radius:2px;}
+    .dialog-close:hover {background:var(--color-brand-surface);}
+    .dialog-foot {font-size:.88rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:14px;}
+    dialog .button {margin-top:20px;}
+    @keyframes arrive {from {opacity:.35;translate:0 6px;}to{opacity:1;translate:0 0;}}
+    .photo-sheet {animation:arrive .48s ease-out both;}
+    @media(max-width:960px) {
+      .offer {grid-template-columns:1fr;gap:12px;}
+      .closing-inner {align-items:flex-start;flex-direction:column;}
+      .nav-links {gap:16px;}.nav-links a {font-size:.86rem;}
+      .hero {gap:27px;}h1 {font-size:clamp(4rem,7.6vw,5.2rem);}
+      .actions {gap:8px;}.button {padding-inline:13px;}
+    }
+    @media(max-width:780px) {
+      .nav-row {min-height:68px;}.menu-btn {display:flex;}
+      .nav-links {display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:12px 5.5vw 18px;border-block:1px solid var(--rule);box-shadow:0 5px 9px #57402b12;}
+      .nav-links.open {display:grid;gap:0;}.nav-links a {font-size:1rem;padding:10px 0;}
+      .hero {grid-template-columns:1fr;gap:32px;padding-top:36px;}
+      h1 {font-size:clamp(3.85rem,10vw,5.5rem);margin:17px 0 19px;}
+      h1 br {display:none;} .intro {max-width:47ch;}
+      .hero .actions {margin-top:22px;}
+      .photo-sheet img {height:clamp(285px,54vw,410px);}
+      .catalogue {grid-template-columns:1fr 1.1fr;gap:22px;}
+      .gallery-image {aspect-ratio:1.17;}
+      .invitation-inner {grid-template-columns:1fr;gap:22px;}
+      .step-list {grid-template-columns:1fr;gap:0;margin-bottom:16px;}
+      .step-list li {display:grid;grid-template-columns:40px 1fr;column-gap:13px;padding:18px 0;}
+      .step-list li::before {grid-row:span 2;margin:0;}
+      .step-list p {max-width:58ch;grid-column:2;}
+      .footer-main {align-items:flex-start;flex-direction:column;}
+    }
+    @media(max-width:560px) {
+      :root {--page:calc(100% - 38px);}
+      .demo-strip {font-size:.71rem;padding-inline:12px;}
+      .photo-sheet {margin-right:7px;}
+      .offers {grid-template-columns:1fr;gap:22px;}
+      .offer {grid-template-columns:47px 1fr;gap:12px;}
+      .offer .ink-drawing {width:46px;height:48px;}
+      .offer:first-child {padding-right:0;}
+      .offer+.offer {padding:22px 0 0;border-left:0;border-top:1px solid #c5b197;}
+      .catalogue {grid-template-columns:1fr;gap:23px;}
+      .gallery-image {aspect-ratio:1.65;}
+      .filter {min-height:47px;padding:11px 1px;}
+      .brand {font-size:1.83rem;gap:8px;}.brand-icon {width:32px;height:32px;}
+      .button {font-size:.89rem;gap:6px;padding-inline:12px;}
+      .button .icon {width:16px;height:16px;}
+    }
+    @media(max-width:355px) {
+      .actions {display:grid;grid-template-columns:1fr;}
+      h1 {font-size:3.45rem;}
+    }
+  </style>
+</head>
+<body id="lap-teteje">
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="biscuit" viewBox="0 0 44 44"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="1.9" d="M17.1 7c1.8-5.7 8.7-5.4 10.2.1 5.9-2.5 10.3 2.6 7.8 7.8 6.3 1.1 7.1 8.3 1.8 10.9 4.2 4.6.5 10.8-5.6 10.1-1.1 6.1-8.2 7.3-11.6 2.5-4.3 4.3-10.2 1.1-10.4-4.9-6.3-.3-8.4-6.7-3.9-10.8C.4 19 2.9 12.4 8.7 12.6 8.5 7 12.8 4.7 17.1 7Z"/><path stroke-width="1.45" d="m14.6 15.3 1.8 1m7.7-4.4 1.3 1.3m5.2 6.5-1.8 1.1m-18.1 5.3 1.9-.6m7.8-5.4 1.3 1.2m1.6 8.5 1.8-1.1m-8 3.6 1.2 1"/></g></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5.2-7 11-7 11S5 15.2 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.1"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="m3 9 9-4 9 4-9 4-9-4Zm1.5 1.2v7.2l7.5 3.5 7.5-3.5v-7.2M12 13v7.5M8.3 6.7l7.5 3.5"/></symbol>
+    <symbol id="stand" viewBox="0 0 24 24"><path d="M3 15h18m-16 0v-1.5a7 7 0 0 1 14 0V15m-7 0v4m-4 1h8m-5-14a1 1 0 1 1 2 0"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="parcel-drawing" viewBox="0 0 84 76"><path d="m5 39 42 12 32-18-42-10L5 39Zm3 1 1 20 37 11 30-17 1-19M46 51v19M20 33l41 11v13m-8-31L22 44v13"/><path d="M42 27C22 24 19 16 23 13c7-5 18 4 19 14Zm0 0c-3-13 4-22 11-19 8 5-3 14-11 19Zm1 0c6-2 13-5 17-4m-19 4c-7 1-11 3-15 6"/><path d="m12 55 10 3m29 7 6-3"/></symbol>
+    <symbol id="table-drawing" viewBox="0 0 84 76"><path d="M6 49c8 4 62 4 72-1m-69 3c5 8 58 9 67-1M39 56v7c-2 4-8 6-14 7 9 4 23 4 34-1-7-1-13-3-13-6v-7M15 48V31c12-6 42-7 56-1v18M15 32c2 5 7 5 9 3 1 7 6 8 9 3 2 8 9 8 11 1 3 5 9 6 12-1 4 3 9 2 9-3 3 1 5-1 6-3M29 26V17c7-5 19-5 28-1v10m-28-9c3 5 8 4 11 1 2 5 8 6 11 1 2 2 5 1 6-2"/><path d="M42 13c-1-8 4-12 8-11 3 5-2 10-8 11Zm-1 0c-6 0-10-4-9-8 5-1 9 2 9 8"/></symbol>
+  </svg>
+  <a href="#tartalom" class="skip">Ugrás a tartalomhoz</a>
+  <div class="demo-strip"><a href="index.html">Koncepciók</a><strong>DEMO</strong> · Munkanév és mintafotók. Az oldal valódi rendelést nem fogad.</div>
+  <header class="site-head">
+    <div class="wrap nav-row">
+      <a class="brand" href="#lap-teteje" aria-label="Vaj és Morzsa, kezdőlap"><svg class="brand-icon" aria-hidden="true"><use href="#biscuit"/></svg>Vaj &amp; Morzsa</a>
+      <button class="menu-btn" type="button" aria-controls="menu-links" aria-expanded="false">Menü <svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      <nav class="nav-links" id="menu-links" aria-label="Főmenü"><a href="#sutemenyeink">Süteményeink</a><a href="#sutiboxok">Sütiboxok</a><a href="#eskuvok">Esküvők és rendezvények</a><a href="#rendeles">Rendelés és kapcsolat</a></nav>
+    </div>
+  </header>
+  <main id="tartalom">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <p class="region"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Aggtelek és Miskolc környékén</p>
+        <h1 id="hero-title">Terítéken a<br> sütemény.</h1>
+        <p class="intro">Kézzel készített édes és sós falatok a vasárnapi vendégséghez, torták és desszertek az ünnepi asztalra.</p>
+        <div class="actions">
+          <a class="button" href="#sutiboxok"><svg class="icon" aria-hidden="true"><use href="#box"/></svg>Sütiboxok</a>
+          <a class="button" href="#eskuvok"><svg class="icon" aria-hidden="true"><use href="#stand"/></svg>Esküvők és rendezvények</a>
+        </div>
+      </div>
+      <figure class="photo-sheet"><img src="images/sutemenyek.jpg" width="1800" height="2400" alt="Aranybarnára sült, virágformájú falatok mintás papírba hajtogatva." fetchpriority="high"><figcaption>Mintafotó</figcaption></figure>
+    </section>
+    <section class="offer-section" aria-labelledby="offer-title"><div class="wrap">
+      <h2 id="offer-title">Milyen alkalomra készülsz?</h2>
+      <div class="offers">
+        <article class="offer" id="sutiboxok"><svg class="ink-drawing" aria-hidden="true"><use href="#parcel-drawing"/></svg><div><h3>Sütiboxok</h3><p>Vigyél egy válogatást vendégségbe, vagy állíts össze saját dobozt azokból az ízekből, amiket szerettek.</p><button type="button" class="text-action" data-panel="boxes">Megnézem a sütiboxokat </button></div></article>
+        <article class="offer" id="eskuvok"><svg class="ink-drawing" aria-hidden="true"><use href="#table-drawing"/></svg><div><h3>Esküvők és rendezvények</h3><p>Torta, aprósütemény vagy egész desszertasztal? Az alkalomhoz és a vendégeid számához igazítjuk a válogatást.</p><button type="button" class="text-action" data-panel="events">Rendezvényre kérek ajánlatot </button></div></article>
+      </div>
+    </div></section>
+    <section class="gallery wrap" id="sutemenyeink" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Süteményeink</h2>
+      <p class="gallery-intro">Válassz kategóriát, és nézz körül az ízelítőben.</p>
+      <div class="catalogue"><div class="filters" role="group" aria-label="Süteménykategóriák">
+        <button class="filter" data-category="sweet" aria-pressed="true" aria-controls="gallery-preview">Édes sütemények </button>
+        <button class="filter" data-category="savory" aria-pressed="false" aria-controls="gallery-preview">Sós sütemények </button>
+        <button class="filter" data-category="cakes" aria-pressed="false" aria-controls="gallery-preview">Torták </button>
+        <button class="filter" data-category="wedding" aria-pressed="false" aria-controls="gallery-preview">Esküvői desszertek </button>
+        <button class="filter" data-category="festive" aria-pressed="false" aria-controls="gallery-preview">Ünnepi finomságok </button>
+      </div>
+      <figure class="gallery-preview" id="gallery-preview" aria-live="polite" aria-atomic="true">
+        <img class="gallery-image" id="gallery-photo" src="images/kekszek.jpg" alt="Kekszek közelről, hangulati mintafotó." width="1400" height="2100" loading="lazy">
+        <div class="gallery-image illustrated" id="gallery-art" hidden><svg class="ink-drawing" aria-hidden="true"><use href="#table-drawing"/></svg></div>
+        <figcaption id="gallery-description">Édes sütemények · Hangulati mintafotó a kategóriához.</figcaption>
+      </figure></div>
+    </section>
+    <section class="invitation" aria-labelledby="intro-title"><div class="wrap invitation-inner"><h2 id="intro-title">A mi asztalunknál</h2><p>Szeretjük az ismerős ízeket, és azt is, amikor egy ünnepre valami különlegeset tervezhetünk. Meséld el, kiket vársz az asztalhoz, és együtt kitaláljuk, mi kerüljön rá.</p></div></section>
+    <section class="steps wrap" id="rendeles" aria-labelledby="steps-title">
+      <h2 id="steps-title">Rendelés és átvétel</h2>
+      <ol class="step-list"><li><h3>Mondd el, mit szeretnél</h3><p>Válassz sütiboxot, vagy kérj ajánlatot a rendezvényedre. Az alkalom előtt legalább 7 nappal jelezd az igényed.</p></li>
+      <li><h3>Egyeztetünk veled</h3><p>Megbeszéljük a választékot, az árat és az időpontot. A rendelés a személyes visszaigazolással válik véglegessé.</p></li>
+      <li><h3>Átadjuk a süteményt</h3><p>Aggteleken személyesen, Miskolcon hetente egyszer veheted át. Más helyszínre a szállítást külön egyeztetjük.</p></li></ol>
+      <details><summary>Átvételi és fizetési tudnivalók</summary><div class="details-body"><p>A miskolci heti átvétel ingyenes. A pontos helyszínt és időpontot előre egyeztetjük. Más címre a szállítás díja az útvonaltól függ.</p><p>Készpénzzel vagy banki átutalással fizethetsz. Nagyobb rendelésnél az egyeztetés során előlegről is megállapodhatunk.</p></div></details>
+    </section>
+    <section class="closing" aria-labelledby="closing-title"><div class="wrap closing-inner"><h2 id="closing-title">Kezdjük az alkalommal.</h2><div class="actions"><button type="button" class="button" data-panel="boxes"><svg class="icon" aria-hidden="true"><use href="#box"/></svg>Sütiboxok</button><button type="button" class="button" data-panel="events"><svg class="icon" aria-hidden="true"><use href="#stand"/></svg>Ajánlatot kérek</button></div></div></section>
+  </main>
+  <footer class="wrap"><div class="footer-main"><a href="#lap-teteje" class="brand"><svg class="brand-icon" aria-hidden="true"><use href="#biscuit"/></svg>Vaj &amp; Morzsa</a><div class="footer-links"><button type="button" data-panel="contact">Kapcsolat</button><button type="button" data-panel="allergens">Termékek és allergének</button><button type="button" data-panel="legal">Adatkezelés és tájékoztatók</button></div></div><p class="footnote">Vasárnapi asztal · DEMO látványterv munkanévvel és mintafotókkal.</p></footer>
+  <dialog aria-labelledby="dialog-title" id="details-dialog"><button type="button" class="dialog-close" aria-label="Bezárás"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button><p class="dialog-tag">DEMO előnézet</p><h2 id="dialog-title"></h2><div id="dialog-content"></div><p class="dialog-foot">A prototípus valódi kérést nem fogad.</p><button class="button" type="button" id="dialog-done">Vissza az oldalra</button></dialog>
+  <script>
+    const menuButton = document.querySelector('.menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    function setMenu(open) {
+      navLinks.classList.toggle('open', open);
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.querySelector('use').setAttribute('href', open ? '#close' : '#menu');
+    }
+    menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') === 'false'));
+    navLinks.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && navLinks.classList.contains('open')) {
+        setMenu(false);
+        menuButton.focus();
+      }
+    });
+    window.matchMedia('(max-width:780px)').addEventListener('change', () => setMenu(false));
+
+    const categories = {
+      sweet: { photo:'images/kekszek.jpg', alt:'Kekszek közelről, hangulati mintafotó.' },
+      savory: { photo:'images/sutemenyek.jpg', alt:'Apró sütemények mintás papíron, hangulati mintafotó.' },
+      cakes: { illustration:'#table-drawing' },
+      wedding: { photo:'images/desszertasztal.jpg', alt:'Megterített desszertasztal, hangulati mintafotó.' },
+      festive: { illustration:'#parcel-drawing' }
+    };
+    const filterButtons = document.querySelectorAll('[data-category]');
+    const galleryPhoto = document.getElementById('gallery-photo');
+    const galleryArt = document.getElementById('gallery-art');
+    const galleryCaption = document.getElementById('gallery-description');
+    filterButtons.forEach(button => button.addEventListener('click', () => {
+      const category = categories[button.dataset.category];
+      filterButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      galleryPhoto.hidden = !category.photo;
+      galleryArt.hidden = !!category.photo;
+      if (category.photo) {
+        galleryPhoto.src = category.photo;
+        galleryPhoto.alt = category.alt;
+      } else {
+        galleryArt.querySelector('use').setAttribute('href', category.illustration);
+      }
+      const description = category.photo ? 'Hangulati mintafotó a kategóriához.' : 'Kategóriaillusztráció. A saját fotó és a választék később kerül ide.';
+      galleryCaption.textContent = button.textContent.trim() + ' · ' + description;
+    }));
+
+    const panels = {
+      boxes: { title:'Sütiboxok', paragraphs:[
+        'A kész válogatások mellett 12, 24 vagy 36 darabos saját dobozt is összeállíthatsz majd. Legalább kétféle süteményt válassz, fajtánként legalább 6 darabot.',
+        'Egy 12 darabos dobozba két fajtából 6–6 darab fér. Az elérhető fajták és a kész válogatások az ellenőrzött kínálattal jelennek meg.'
+      ] },
+      events: { title:'Rendezvényes ajánlatkérés', paragraphs:[
+        'Az egyeztetéshez az alkalomra, a dátumra, a helyszínre és a várható létszámra lesz szükség. Azt is elmondhatod majd, milyen ízeket vagy tálalást képzeltél el.',
+        'Legalább 7 nappal előre tervezz. A lehetőségekről és az árról személyesen egyeztetünk, a rendelést külön igazoljuk vissza.'
+      ] },
+      contact: { title:'Kapcsolat', paragraphs:['Aggteleken személyes, Miskolcon heti egyszeri átvétellel számolhatsz. A pontos átvételi adatok és az ellenőrzött elérhetőségek az éles oldalon jelennek meg.'] },
+      allergens: { title:'Termékek és allergének', paragraphs:['A végleges kínálathoz süteményenként olvashatod majd az összetevőket és az allergéneket. Az egyedi igényeket a választás előtt személyesen is egyeztetheted.'] },
+      legal: { title:'Adatkezelés és tájékoztatók', paragraphs:['Az éles rendelési felülethez tartozó vállalkozói adatok és adatkezelési tájékoztatók a végleges oldalon lesznek olvashatók. Ez az előnézet rendelési adatot nem gyűjt.'] }
+    };
+    const dialog = document.getElementById('details-dialog');
+    const dialogContent = document.getElementById('dialog-content');
+    document.querySelectorAll('[data-panel]').forEach(trigger => trigger.addEventListener('click', () => {
+      const panel = panels[trigger.dataset.panel];
+      document.getElementById('dialog-title').textContent = panel.title;
+      dialogContent.replaceChildren(...panel.paragraphs.map(text => {
+        const paragraph = document.createElement('p');
+        paragraph.textContent = text;
+        return paragraph;
+      }));
+      dialog.showModal();
+    }));
+    dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+    document.getElementById('dialog-done').addEventListener('click', () => dialog.close());
+  </script>
+  <script>
+    // Az előnézeti iframe-ek saját CSS-t használnak, így nem indítanak új CDN-fordítót.
+    if (window.self === window.top) {
+      const tailwindScript = document.createElement('script');
+      tailwindScript.src = 'https://cdn.tailwindcss.com';
+      tailwindScript.onload = () => {
+        if (window.tailwind) { tailwind.config={corePlugins:{preflight:false},theme:{extend:{colors:{          'brand-primary': 'var(--color-brand-primary)',
+          'brand-secondary': 'var(--color-brand-secondary)',
+          'brand-accent': 'var(--color-brand-accent)',
+          'brand-bg': 'var(--color-brand-bg)',
+          'brand-surface': 'var(--color-brand-surface)',
+          'brand-text': 'var(--color-brand-text)',
+          'brand-muted': 'var(--color-brand-muted)'},fontFamily:{heading:'var(--font-heading)',body:'var(--font-body)'}}}}; }
+      };
+      document.body.appendChild(tailwindScript);
+    }
+  </script>
+</body>
+</html>

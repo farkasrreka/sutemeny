@@ -9,14 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>if(window.tailwind) { tailwind.config={theme:{extend:{colors:{          'brand-primary': 'var(--color-brand-primary)',
+  <script src="https://cdn.tailwindcss.com" defer></script>
+  <script>document.addEventListener('DOMContentLoaded',()=>{if(window.tailwind) { tailwind.config={corePlugins:{preflight:false},theme:{extend:{colors:{          'brand-primary': 'var(--color-brand-primary)',
           'brand-secondary': 'var(--color-brand-secondary)',
           'brand-accent': 'var(--color-brand-accent)',
           'brand-bg': 'var(--color-brand-bg)',
           'brand-surface': 'var(--color-brand-surface)',
           'brand-text': 'var(--color-brand-text)',
-          'brand-muted': 'var(--color-brand-muted)'},fontFamily:{heading:'var(--font-heading)',body:'var(--font-body)'}}}}; }</script>
+          'brand-muted': 'var(--color-brand-muted)'},fontFamily:{heading:'var(--font-heading)',body:'var(--font-body)'}}}}; }});</script>
   <style>
     :root {
       --color-brand-primary: #455544;

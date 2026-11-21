@@ -80,4 +80,4 @@ A részletes, jóváhagyott menü és szekciósorrend a `brief.md` fájlban tal�
 
 ## Következő lépés
 
-A jóváhagyott briefből a `/generalas` lépésben készülhetnek az első kezdőoldal-koncepciók. A tervezési állapot `brief_complete`; a weboldal-generálás még nem indult el.
+A jóváhagyott briefből elkészült három különböző kezdőoldal-koncepció: Vasárnapi asztal, Zsályás műhely és Édes szalon. A generálás állapota `prototypes_complete`; az `index.html` választóoldalról mindhárom teljes oldal és mobil előnézet elérhető. Következő lépés a felhasználói visszajelzés és az irány kiválasztása vagy részleteinek ötvözése.

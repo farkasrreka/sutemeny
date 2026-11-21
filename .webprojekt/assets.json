@@ -23,32 +23,46 @@
     {
       "family": "DM Serif Display",
       "files": 1,
-      "latin_ext_css": false
+      "latin_ext_css": false,
+      "hungarian_glyphs_verified": true
     },
     {
       "family": "DM Sans",
       "files": 3,
-      "latin_ext_css": false
+      "latin_ext_css": false,
+      "hungarian_glyphs_verified": true
     },
     {
       "family": "Fraunces",
       "files": 2,
-      "latin_ext_css": false
+      "latin_ext_css": false,
+      "hungarian_glyphs_verified": true
     },
     {
       "family": "Manrope",
       "files": 3,
-      "latin_ext_css": false
+      "latin_ext_css": false,
+      "hungarian_glyphs_verified": true
     },
     {
       "family": "Cormorant Garamond",
       "files": 2,
-      "latin_ext_css": false
+      "latin_ext_css": false,
+      "hungarian_glyphs_verified": true
     },
     {
       "family": "Source Sans 3",
       "files": 2,
-      "latin_ext_css": false
+      "latin_ext_css": false,
+      "hungarian_glyphs_verified": true
     }
+  ],
+  "font_licenses": [
+    "fonts/cormorant-garamond-LICENSE.txt",
+    "fonts/dm-sans-LICENSE.txt",
+    "fonts/dm-serif-display-LICENSE.txt",
+    "fonts/fraunces-LICENSE.txt",
+    "fonts/manrope-LICENSE.txt",
+    "fonts/source-sans-3-LICENSE.txt"
   ]
 }
