@@ -1,0 +1,164 @@
+# Brand brief
+
+**Állapot:** jóváhagyott tervezési alap — 2026. november 21.
+**Dátum:** 2026. november 21.
+**Projekt:** kézműves süteményes vállalkozás új, magyar nyelvű weboldala.
+**Munkanév:** Vaj & Morzsa — nem végleges márkanév.
+
+Forrás: a hozott `codex_sutemenyes_weboldal_brief_v1.md`, a `suti_weboldal_3_latvanyterv.html`, valamint a tervezési beszélgetés. A felhasználó két döntést rögzített: a két vásárlói kör egyformán fontos; a nyitórész B, osztott elrendezésű legyen. A teljes briefet, benne a tervezői szöveg- és szekciójavaslatokkal, 2026. november 21-én jóváhagyta. A külön megjelölt végleges tartalmak és üzleti adatok továbbra is elkészítendők.
+
+## Pozicionálás
+
+- **Vállalkozás:** kézzel készített édes és sós sütemények, torták, sütiboxok és rendezvényes desszertek Aggtelek és Miskolc térségében, személyes egyeztetéssel.
+- **Ideális ügyfél — két egyformán fontos kör:**
+  - Helyi családok és magánszemélyek, akik vendégséghez, családi ünnephez, ajándékba vagy más alkalomra keresnek igényesen elkészített süteményt, illetve sütiboxot.
+  - Esküvőt vagy más rendezvényt szervezők, akik az alkalomhoz és a létszámhoz igazított süteményeket, tortát vagy desszertasztalt szeretnének.
+- **Elsődleges CTA:** rendelési vagy ajánlatkérési igény leadása. A két célcsoport eltérő belépési útvonalat kap, egyenlő üzleti hangsúllyal.
+- **Megkülönböztető:** a leírt kínálat a házias ízeket különleges kombinációkkal és igényes díszítéssel kapcsolja össze; kész válogatások mellett szabályok szerint saját sütibox is összeállítható, a rendezvényes kínálat pedig személyesen egyeztethető. Nem állítunk igazolatlan piaci egyediséget.
+- **Pozicionálási állítás:** Otthonos ízek és gondosan elkészített finomságok a vendégségtől az esküvőig. A vásárló kész sütiboxból választhat, saját válogatást állíthat össze, vagy az alkalomra szabott ajánlatot kérhet. Az átvételt és a részleteket személyesen egyeztetik vele.
+
+## Márkahang és tónus
+
+- **Személyiség:** meleg, gondos, visszafogottan elegáns.
+- **Tónus:** közvetlen, tegező, egyszerű és segítőkész; a rendelési feltételeket világosan mondja el.
+- **Ilyenek vagyunk:** házias ízek; igényes tálalás; személyes egyeztetés; átlátható választás és rendelési menet.
+- **Ilyenek NEM vagyunk:** távolságtartó luxusmárka; túlzsúfolt akciós webshop; túlzó állításokra épülő vállalkozás.
+- **Szövegírási alap:** az elegáns megjelenés mellett az elérhetőség és az otthonosság maradjon érezhető. A forrásban említett elérhető árakból nem következik igazolható ár-összehasonlítás vagy kitalálható konkrét ár.
+
+## Vizuális identitás
+
+### Szín-megkötések
+
+- **Kiindulási preferencia a hozott briefből:** törtfehér `#F7F3EB`, homok `#E5D5BC`, karamell `#BCA083`, kakaóbarna `#6F5140`, zsálya `#A3A38A`.
+- **Horgony színek:** pontos hex-kódhoz kötött kötelező márkaszín nincs rögzítve; a fenti értékek kiindulási alapok.
+- **Kerülendő:** nincs külön felhasználói színtilalom megadva. Az olvashatóság elsőbbséget élvez a kiinduló kódok pontos megtartásával szemben.
+
+### Font-megkötések
+
+- **Kötelező font:** nincs — a designer választ a koncepcióhoz illő, magyar ékezeteket jól kezelő betűket.
+- **Kiindulási karakter:** elegáns serif címsorok, könnyen olvasható sans-serif törzsszöveg.
+
+> A végleges paletta és a konkrét fontok a koncepció kidolgozásakor dőlnek el, a fenti meleg, otthonos irányon belül.
+
+### Vizuális stílus
+
+- **Kulcsszavak:** természetes, otthonos, elegáns, levegős, étvágygerjesztő.
+- **Inspirációs minták:** a hozott HTML három elrendezése közös krémes-barnás világot, serif címeket, nagy süteményfotókat és egyszerű tipográfiai márkajelzést használ. Külső inspirációs oldalak elemzése nem történt; a Pexels-képek csak stílusminták.
+- **Kiválasztott nyitórész:** B — osztott szöveg és fotó. Asztalon javasolt a szöveg balra és a fotó jobbra.
+- **Mobil sorrend, javaslat:** rövid bemutatkozás → mindkét továbblépési lehetőség → fotó. A látogató gyorsan értse meg a kínálatot és a földrajzi körzetet.
+- **Csináld:** nagy, jól olvasható címek; bőséges tér; kevés, erős fotó; következetes gombok; a két vásárlói útvonal hasonló vizuális súlya; működő mobil menü; mobilon is kényelmes vezérlők.
+- **Ne csináld:** szöveget elnyomó kollázs; túl sok dekoráció; nehezen olvasható halvány szövegek; hamis termékfotók, vélemények vagy értékelésszámok; nem működő rendelési gombok.
+- **Logó:** egyszerű tipográfiai wordmark, legfeljebb apró motívummal. A névválasztás lezárásáig a munkanév státusza legyen egyértelmű a prototípusban. A végleges név és domain ellenőrzése külön feladat.
+
+# Oldaltérkép
+
+## Oldalak (v1 — indulás)
+
+Az alábbiak az első éles oldal tervezett felületei. A következő fejlesztési lépés még prototípus; az éles funkciók csak a háttérrendszer és a valós tartalmak elkészülte után indulnak.
+
+### Főoldal
+
+- **Célja:** bemutatni a vállalkozást, és egyforma hangsúllyal elindítani a látogatót a sütiboxok vagy a rendezvényes ajánlatkérés felé.
+- **Szekciók:** osztott nyitórész; két vásárlói útvonal; kínálati kategóriák; aktív szezonális kiemelés; rövid bemutatkozás; rendelés és átvétel; valódi vélemények, ha rendelkezésre állnak; záró kapcsolat és lábléc.
+- **Tartalom állapota:** a tartalmi keret ismert; végleges szövegek megírandók, saját képek és valós üzleti adatok átadandók. Jelölt helyőrző csak prototípusban használható.
+
+### Süteményeink
+
+- **Célja:** böngészhetővé tenni a választékot és segíteni az érdeklődő választását.
+- **Szekciók:** rövid bevezető; kategóriaszűrők; képes galéria; rövid termékleírást megjelenítő panel; átjárás a sütiboxokhoz és a rendezvényes ajánlatkéréshez; jól elérhető termékinformációk.
+- **Kategóriák:** édes sütemények, sós sütemények, torták, esküvői desszertek, ünnepi finomságok.
+- **Tartalom állapota:** kategóriák ismertek; valódi terméknevek, leírások, fotók és az elérhető kínálat átadandó. Külön termék-adatlap nem szükséges.
+
+### Sütiboxok
+
+- **Célja:** kész válogatás kiválasztása vagy érvényes egyedi összeállítás létrehozása, majd igény leadása.
+- **Szekciók:** fix boxok; saját box összeállítása; a választási szabályok és a kitöltött kapacitás jelzése; rendelési tudnivalók; dátum és átvételi mód; igénylő űrlap.
+- **Tartalom állapota:** működési szabályok ismertek; tényleges boxkínálat, boxba választható sütik, fotók és fix boxárak átadandók.
+
+### Esküvők és rendezvények
+
+- **Célja:** bizalmat építeni és az alkalomhoz illő ajánlatkérést fogadni.
+- **Szekciók:** rövid szolgáltatásbemutató; elérhető saját referenciák; egyeztetés menete; ajánlatkérő űrlap.
+- **Űrlap:** alkalom, dátum, helyszín, létszám, elképzelés, név és szükséges kapcsolattartási adatok; fájlfeltöltés nélkül.
+- **Tartalom állapota:** szolgáltatási keret ismert; szöveg megírandó, referenciák átadandók. Referencia hiányában nem készül kitalált esküvő vagy üres referencia-szekció.
+
+### Rendelés és kapcsolat
+
+- **Célja:** érthetően bemutatni a rendelés véglegesítését és a személyes egyeztetés lehetőségeit.
+- **Szekciók:** rendelés menete; legalább 7 napos előrendelés; átvétel és szállítás; fizetés és esetleges előleg; igazolt elérhetőségek; moderált vélemény beküldése; tájékoztatók hivatkozásai.
+- **Tartalom állapota:** a folyamat alapjai ismertek; valós telefonszám, e-mail, közösségi linkek, pontos átvételi adatok és előlegfeltételek átadandók.
+
+### Allergén- és termékinformációk
+
+- **Célja:** a hozott brief szerinti részletes információk könnyű elérése a kérés leadása előtt.
+- **Szekciók:** valós kínálathoz rendelt összetevő- és allergéninformációk; az egyedi igények egyeztetésének lehetősége; szükséges további terméktájékoztatás.
+- **Tartalom állapota:** elkészítendő és élesítés előtt ellenőrizendő. Általános figyelmeztetés nem helyettesítheti a forrásbriefben kért részletes adatokat. Igazolatlan allergénmentességi ígéret nem használható.
+
+### Jogi és adatkezelési tájékoztatók
+
+- **Célja:** az induláshoz szükséges, valós vállalkozói és adatkezelési információk elérhetősége.
+- **Elérés:** láblécből és a megfelelő űrlapok mellől, a tartalomhoz illő külön oldalakon.
+- **Tartalom állapota:** elkészítendő, tényleges működéshez igazítandó és élesítés előtt ellenőrizendő. A tervezés nem állapítja meg a konkrét jogi megfelelést.
+
+## Oldalak (v2 — később)
+
+Jelenleg nincs külön meghatározott v2-oldal. Blog, vásárlói fiók, online bankkártyás fizetés és hosszú „Rólunk” oldal nem része a vállalt terjedelemnek; ezeket nem vezetjük be automatikusan későbbi funkcióként sem.
+
+## Kezdőoldal szekció-bontás
+
+| Szekció | Szükséges tartalom | CTA | Tartalom állapota |
+| --- | --- | --- | --- |
+| Fejléc és navigáció | Munkanév/végleges név, egyszerű menü, Aggtelek–Miskolc körzet jelzése | Süteményeink; Sütiboxok; Esküvők és rendezvények; Rendelés és kapcsolat | Menüpontok rögzítve; név és logó véglegesítendő |
+| B — osztott nyitórész | Rövid közös márkaüzenet, saját süteményfotó, körzet | „Sütiboxok” és „Esküvők és rendezvények”, hasonló hangsúllyal | Elrendezés kiválasztva; szöveg megírandó, saját fotó átadandó |
+| Két vásárlói útvonal | Két rövid, hasonló méretű bemutató: boxok/alkalmi sütik és rendezvények | „Megnézem a sütiboxokat”; „Rendezvényre kérek ajánlatot” | Keret ismert; szöveg és fotók elkészítendők |
+| Kínálati ízelítő | Valós kínálathoz kapcsolódó kategóriák és kevés saját kép | „Összes sütemény” | Kategóriák ismertek; tartalom átadandó |
+| Szezonális kiemelés — feltételes | Aktív kampány címe, rövid szövege, képe, aktuális boxai | A kampányhoz tartozó sütiboxok | Csak valódi, aktív kampánynál jelenik meg |
+| Rövid bemutatkozás | Személyes, néhány mondatos történet; saját kép, ha van | Szükség esetén kapcsolat | Megírandó; külön hosszú oldal nem készül |
+| Rendelés és átvétel | 3 lépés: igény leadása → személyes egyeztetés és visszaigazolás → elkészítés és átadás; minimum 7 nap; körzet | „Rendelési tudnivalók” | Folyamat ismert; pontos átvételi adatok átadandók |
+| Vásárlói vélemények — feltételes | Valódi, közzétehető, jóváhagyott vélemények | Nem kötelező | Jelenleg nincs átadott tartalom; addig a szekció kimarad |
+| Záró blokk és lábléc | Két vásárlói útvonal ismétlése, valós elérhetőségek, termékinformációk és tájékoztatók | „Sütiboxok”; „Ajánlatot kérek” | Kapcsolati és tájékoztató tartalom átadandó |
+
+## Tartalom-leltár
+
+- **Használatra kész:** az eredeti részletes fejlesztési brief; működési szabályok; kategóriák; a két célcsoport egyenlő prioritása; a B nyitóelrendezés választása.
+- **Elkészítendő:** végleges név és logó; webszövegek; tényleges termék- és boxkínálat; boxba választható sütik listája; fix boxárak; saját fotók; elérhetőségek; igazolt átvételi helyek és időpontok; előleg- és szállítási feltételek; termék-, allergén-, vállalkozói és adatkezelési információk.
+- **Meglévő assetek a mappában:** a három HTML-elrendezés és azok ideiglenes távoli mintaképei, valamint beágyazott rajzos helyettesítői. Külön saját fotó vagy logófájl nincs átadva.
+- **Feltételes tartalom:** saját referenciák és valódi vásárlói vélemények. Hiányukban az ezekre épülő szekciók nem jelennek meg üresen.
+- **Prototípus-helyőrzők:** egyértelmű DEMO jelöléssel használhatók. Valósnak látszó terméknevet, árat, címet, elérhetőséget vagy véleményt nem találunk ki. Az eredeti brief miskolci DEMO adatai nem megerősített üzleti adatok.
+
+## CTA stratégia
+
+- **Elsődleges cselekvés:** konkrét rendelési vagy ajánlatkérési igény leadása; a beküldés még nem elfogadott rendelés.
+- **Sütibox útvonal:** „Sütiboxok” → fix válogatás vagy saját összeállítás → „Sütiboxigény elküldése”.
+- **Rendezvény útvonal:** „Esküvők és rendezvények” → bemutatás és referenciák → „Ajánlatkérés elküldése”.
+- **Másodlagos CTA:** „Süteményeink” / „Összes sütemény” → galéria és kínálati tájékozódás.
+- **CTA elhelyezés:** a két fő útvonal a nyitórészben, a hozzájuk tartozó bemutatóknál és a záró blokkban is elérhető; mobilon is könnyen megkülönböztethető. Az egyenlő prioritás nem követeli meg, hogy minden oldalon minden gomb azonos megjelenésű legyen.
+- **Beküldés utáni szöveg:** a rendszer a kérés beérkezését jelzi; az ár, a kapacitás és a véglegesítés személyes egyeztetés tárgya. Automatikus elfogadást vagy kifizetett vásárlást nem állít.
+
+# Működési keretek a további tervezéshez
+
+## Sütiboxok és rendelés
+
+- Fix boxok: adminban szerkeszthető tartalom, fotó, elérhetőség és valós HUF ár. Egyedi box esetén nincs automatikusan kitalált ár.
+- Egyedi kapacitások kezdetben: 12, 24, 36 darab. Legalább kétféle sütemény, választott fajtánként legalább 6 darab, utána egyesével emelhető mennyiség; az összeg pontosan egyezzen a kapacitással. A 12 darabos box 6+6; a 24 darabosban például 6+7+11 is érvényes.
+- A felület megmutatja az aktuális mennyiséget, a hátralévő helyet és a szabályokat. Hibás összeállítás nem küldhető el. Csak boxhoz engedélyezett, aktív és elérhető sütemény választható.
+- Regisztráció nélküli, a rendeléstípushoz igazított űrlapok, a szükséges személyes és kapcsolattartási adatokkal, dátummal, átvételi móddal és megjegyzéssel.
+- Minimum 7 napos előrendelés, `Europe/Budapest` időzóna, tiltott napok és szünetek ellenőrzése a kliensen és a szerveren is.
+- A működő háttérrendszerben a kérés az adminba kerül; a vásárló beérkezési értesítést, a vállalkozó e-mail-értesítést kap. Az elfogadás külön, személyes egyeztetést követő lépés.
+- Fizetés készpénzzel vagy banki átutalással; nagyobb rendelésnél egyeztetett előleg. Online kártyás fizetés nincs.
+
+## Átvétel és adminisztráció
+
+- Aggtelek: személyes átvétel, egyeztetett részletekkel. Miskolc: heti egyszeri ingyenes átvétel, még véglegesítendő helyen és időben. Egyéb szállítás egyedileg egyeztetett díjjal; belső benzinköltség-becslés nem vásárlói végleges ár.
+- Jelszóval védett egyadminos kezelőfelület: galéria, kategóriák, képek, fix boxok és áraik, boxválaszték, kapacitások, kampányok, átvételi adatok, lezárt napok és vélemények kezelése.
+- Rendelési státuszok: új, egyeztetés alatt, visszaigazolt, elkészítés alatt, átadott, lemondott; manuális váltás, adminjegyzet, keresés és szűrés.
+- Szezonális megjelenés kézzel kapcsolható; a kikapcsolás nem töröl korábbi rendeléseket. Vélemény csak moderálás után válhat nyilvánossá, spamvédelemmel.
+- Biztonságos adatkezelés, szerveroldali validáció, jogosultságkezelés és értesítési hibák kezelése szükséges a háttérrendszerben. Titkos kulcs és adminjelszó nem kerülhet a publikus kódba.
+
+## Megvalósítási fázisok
+
+1. **Vizuális koncepció és kattintható frontend prototípus:** a B nyitóelrendezésből kiindulva; galéria, boxösszeállító, űrlapok és mobilnézet későbbi kidolgozásával. DEMO adatokkal, valós kérésküldés és tárolás nélkül. A koncepciógenerálás első tárgya a kezdőoldal.
+2. **Háttérrendszer és admin:** adatbázis, belépés, képfeltöltés, rendeléskezelés, értesítések, moderáció, kampányok és rendelési naptár.
+3. **Valós tartalom és élesítés:** saját fotók, végleges név/domain, ellenőrzött kínálat, árak, elérhetőségek és átvételi adatok; szükséges tájékoztatók és termékinformációk; működési és mobiltesztek.
+
+Az eredeti fejlesztési brief részletes működési és átvételi követelményei továbbra is érvényesek, ahol ezt a tervezési brief vagy későbbi felhasználói döntés nem módosítja őket. Külső szolgáltató, aktuális díj és technológiai csomag még nincs véglegesítve; ezek a megvalósítás előtt ellenőrizendők. A mostani tervezés nem jelent publikálást vagy élő rendelésfogadást.

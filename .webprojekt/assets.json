@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "file": "images/sutemenyek.jpg",
+      "source": "https://images.pexels.com/photos/32112097/pexels-photo-32112097.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "bytes": 400980,
+      "demo": true
+    },
+    {
+      "file": "images/desszertasztal.jpg",
+      "source": "https://images.pexels.com/photos/7026990/pexels-photo-7026990.jpeg?auto=compress&cs=tinysrgb&w=1800",
+      "bytes": 173202,
+      "demo": true
+    },
+    {
+      "file": "images/kekszek.jpg",
+      "source": "https://images.pexels.com/photos/28857430/pexels-photo-28857430.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "bytes": 88482,
+      "demo": true
+    }
+  ],
+  "fonts": [
+    {
+      "family": "DM Serif Display",
+      "files": 1,
+      "latin_ext_css": false
+    },
+    {
+      "family": "DM Sans",
+      "files": 3,
+      "latin_ext_css": false
+    },
+    {
+      "family": "Fraunces",
+      "files": 2,
+      "latin_ext_css": false
+    },
+    {
+      "family": "Manrope",
+      "files": 3,
+      "latin_ext_css": false
+    },
+    {
+      "family": "Cormorant Garamond",
+      "files": 2,
+      "latin_ext_css": false
+    },
+    {
+      "family": "Source Sans 3",
+      "files": 2,
+      "latin_ext_css": false
+    }
+  ]
+}
