@@ -5,8 +5,21 @@
   "direction_count": 3,
   "entrypoint": "index.html",
   "prototype_files": [
+    "koncepcio-4-rozsakrem.html",
+    "koncepcio-5-vajrozsa-muhely.html",
+    "koncepcio-6-edes-kirakat.html"
+  ],
+  "round": 2,
+  "previous_prototype_files": [
     "koncepcio-1-vasarnapi-asztal.html",
     "koncepcio-2-zsalyas-muhely.html",
     "koncepcio-3-edes-szalon.html"
-  ]
+  ],
+  "active_direction_ids": [
+    4,
+    5,
+    6
+  ],
+  "previous_entrypoint": "index-elso-kor.html",
+  "total_prototype_count": 6
 }

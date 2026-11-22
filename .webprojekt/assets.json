@@ -64,5 +64,42 @@
     "fonts/fraunces-LICENSE.txt",
     "fonts/manrope-LICENSE.txt",
     "fonts/source-sans-3-LICENSE.txt"
+  ],
+  "generated_images_round2": [
+    {
+      "key": "cupcake",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-b35a28ae-ab38-41e1-ae61-9fcccff7c051.png",
+      "destination": "images/round2/cupcake.png",
+      "role": "DEMO látványillusztráció",
+      "tool": "built-in image_gen"
+    },
+    {
+      "key": "cake",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-c42b6fcc-f471-44f8-9eca-edd3e056ef0a.png",
+      "destination": "images/round2/cake.png",
+      "role": "DEMO látványillusztráció",
+      "tool": "built-in image_gen"
+    },
+    {
+      "key": "pastries",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-409bd133-963b-4d2d-a365-f121341ba58a.png",
+      "destination": "images/round2/pastries.png",
+      "role": "DEMO látványillusztráció",
+      "tool": "built-in image_gen"
+    },
+    {
+      "key": "savory",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-f448bec8-c9c5-4810-b04d-9a4e5cb3e7ca.png",
+      "destination": "images/round2/savory.png",
+      "role": "DEMO látványillusztráció",
+      "tool": "built-in image_gen"
+    },
+    {
+      "key": "celebration-cake",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-d08eb13c-1167-4087-b00d-7e5fab7b7d5b.png",
+      "destination": "images/round2/celebration-cake.png",
+      "role": "DEMO látványillusztráció",
+      "tool": "built-in image_gen"
+    }
   ]
 }

@@ -7,6 +7,18 @@
 
 Forrás: a hozott `codex_sutemenyes_weboldal_brief_v1.md`, a `suti_weboldal_3_latvanyterv.html`, valamint a tervezési beszélgetés. A felhasználó két döntést rögzített: a két vásárlói kör egyformán fontos; a nyitórész B, osztott elrendezésű legyen. A teljes briefet, benne a tervezői szöveg- és szekciójavaslatokkal, 2026. november 21-én jóváhagyta. A külön megjelölt végleges tartalmak és üzleti adatok továbbra is elkészítendők.
 
+## Felhasználói vizuális pontosítás, második koncepciókör (2026. november 22.)
+
+Az első három koncepció túl egyszerűnek bizonyult; közülük az első áll legközelebb a kívánt hangulathoz, de egyik sincs kiválasztva. A felhasználó két képes inspirációt adott és újabb három, ezekhez hasonló koncepciót kért. Kifejezett színpreferencia a rózsaszín és a bézs együtt.
+
+**Ez a pontosítás felülírja az alábbi eredeti brief vizuális visszafogottságát ott, ahol ütköznek:** több süteménykép, nagy körbevágott termékkompozíciók, rétegzett nyitórész, puha kártyák, változatos képes kínálati mozaik és több kézműves részlet szükséges. Nem elegendő a korábbi oldalakat rózsaszínre színezni. A B nyitórész alapja (bal szöveg, jobb süteménykompozíció; mobilon szöveg és két CTA a kép előtt), a két célcsoport azonos fontossága és minden üzleti/működési követelmény megmarad.
+
+- Első referencia: világos rózsaszín Food yo cukrászdai terv, nagy körbevágott sütemények, karakteres serif, puha lekerekítések, átfedő választó és képes kategóriák. Helyi másolat: `inspiraciok/food-rozsaszin.png`.
+- Második referencia: bézs pékség, nagy önálló péksütemények és rajzos sütőeszközök, erős sans-serif címek, változó méretű képcsempék és gazdagabb kínálati rács. Helyi másolat: `inspiraciok/pekseg-referencia.jpg`.
+- A referencia webshop-elemei, kitalált árai, értékelései, fiók- és kosárfunkciói nem kerülnek át.
+- A generált körbevágott süteményképek kizárólag megjelölt DEMO látványillusztrációk; nem valódi termékfotók, nem igazolt kínálat és nem referenciamunkák. Valódi terméknevet, árat vagy ügyfélvéleményt továbbra sem találunk ki.
+- A név továbbra is a Vaj & Morzsa munkanév. Az első kör oldalai megmaradnak; az új irányok 4–6. számmal készülnek.
+
 ## Pozicionálás
 
 - **Vállalkozás:** kézzel készített édes és sós sütemények, torták, sütiboxok és rendezvényes desszertek Aggtelek és Miskolc térségében, személyes egyeztetéssel.

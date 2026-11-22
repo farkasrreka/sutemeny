@@ -1,55 +1,19 @@
 {
   "directions": [
     {
-      "id": 1,
-      "slug": "vasarnapi-asztal",
-      "name": "Vasárnapi asztal",
-      "description": "Levegős, meleg pékséghangulat, nagy, karakteres serif címmel és nyugodt, téglalap alakú fotóval. A sütőpapír és a szépen megterített családi asztal világa adja az arányokat; nyitott elrendezések és kakaóbarna felületek váltakoznak.",
-      "rationale": "Az otthonosságot és a gondos elkészítést emeli ki, miközben a sütiboxok és a rendezvények ugyanannyi figyelmet kapnak.",
+      "id": 4,
+      "slug": "rozsakrem",
+      "name": "Rózsakrém",
+      "description": "Krémes rózsaszín, gazdag cukrászdai nyitás nagy körbevágott tortával és cupcake-kel. Karakteres serif, szélesen lekerekített hero, a nyitórész aljára rálógó alkalomválasztó, öt képes kategória és változatos desszertkártyák.",
+      "rationale": "A rózsaszín Food yo referencia rétegzett, étvágygerjesztő termékvilágát kapcsolja az első kör meleg otthonosságához.",
       "palette": {
-        "primary": "#674533",
-        "secondary": "#D7C0A0",
-        "accent": "#9C6F45",
-        "bg": "#FAF6EE",
-        "surface": "#EEE2CE",
-        "text": "#382A23",
-        "muted": "#746154"
-      },
-      "fonts": {
-        "heading": {
-          "family": "DM Serif Display",
-          "fallback": "Georgia, serif"
-        },
-        "body": {
-          "family": "DM Sans",
-          "fallback": "Arial, sans-serif"
-        },
-        "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap"
-      },
-      "contrast_axes": {
-        "density": "spacious",
-        "typography": "large sturdy serif + restrained sans",
-        "hero": "split screen 48/52, rectangular photo",
-        "visual_metaphor": "bakery table and folded paper",
-        "section_rhythm": "open alternating layouts",
-        "shape": "small soft corners and paper edges",
-        "motion": "single slow entrance; responsive interactions"
-      }
-    },
-    {
-      "id": 2,
-      "slug": "zsalyas-muhely",
-      "name": "Zsályás műhely",
-      "description": "Világos zsályaszínű, természetes műhelyhangulat. Lágy ívű, álló fotó, testesebb Fraunces címek és kerekded vezérlők; váltakozó zöld és törtfehér felületek, egyedi hullámos átmenettel.",
-      "rationale": "A természetes melegség és a személyes odafigyelés felől közelít; a barátságos formák mellett a kínálat és az igénylés egyszerűen áttekinthető.",
-      "palette": {
-        "primary": "#455544",
-        "secondary": "#B5BEA3",
-        "accent": "#A77D54",
-        "bg": "#F7F6EE",
-        "surface": "#E4E8D9",
-        "text": "#303C30",
-        "muted": "#626D5B"
+        "primary": "#A83F62",
+        "secondary": "#E4BD9C",
+        "accent": "#D76B8E",
+        "bg": "#FFF9F4",
+        "surface": "#FBE8EC",
+        "text": "#35241F",
+        "muted": "#795F58"
       },
       "fonts": {
         "heading": {
@@ -57,57 +21,92 @@
           "fallback": "Georgia, serif"
         },
         "body": {
-          "family": "Manrope",
+          "family": "DM Sans",
           "fallback": "Arial, sans-serif"
         },
-        "google_fonts_url": "https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500&family=Manrope:wght@400;500;600&display=swap"
+        "google_fonts_url": "https://fonts.googleapis.com/css2?family=Fraunces&family=DM+Sans&display=swap"
       },
       "contrast_axes": {
-        "density": "balanced",
-        "typography": "soft expressive serif + geometric sans",
-        "hero": "split screen 53/47, arched portrait photo",
-        "visual_metaphor": "botanical pastry workshop",
-        "section_rhythm": "organic full-width color fields",
-        "shape": "arches and rounded controls",
-        "motion": "soft reveal and interactive filter responses"
+        "density": "rich, balanced",
+        "typography": "expressive hefty serif",
+        "hero": "split, pale pink rounded stage with giant overlapping cutouts",
+        "visual_metaphor": "pink cream patisserie",
+        "section_rhythm": "overlapping planner, category row, mixed editorial and product grid",
+        "shape": "wide rounded panels and soft cards"
       }
     },
     {
-      "id": 3,
-      "slug": "edes-szalon",
-      "name": "Édes szalon",
-      "description": "Finoman ünnepi, szalonszerű megjelenés karamellszínű és kakaóbarna hangsúlyokkal. Könnyed, nagy Cormorant címek, matt keretbe foglalt fotó, szögletes részletek és meghívókártyát idéző, tágas felületek.",
-      "rationale": "Az igényes díszítéshez és az ünnepi alkalmakhoz kapcsolódik, közben a személyes és elérhető karaktert is megőrzi, a sütiboxokat egyenrangú ajánlatként bemutatva.",
+      "id": 5,
+      "slug": "vajrozsa-muhely",
+      "name": "Vajrózsa műhely",
+      "description": "Meleg bézs és kakaó rózsaszín hangsúlyokkal, nagy lebegő péksütemények és kézzel rajzolt sütőeszközök. Erős sans-serif tipográfia, részletgazdag nyitókompozíció, váltakozó méretű képes mozaikcsempék és rózsaszín boxbemutató.",
+      "rationale": "A második referencia vajszínű, körbevágott péksüteményes világát ülteti át a kért rózsaszín–bézs színpárra.",
       "palette": {
-        "primary": "#714D3D",
-        "secondary": "#C7A98A",
-        "accent": "#8A714D",
-        "bg": "#FDFBF6",
-        "surface": "#EDDECC",
-        "text": "#422F28",
-        "muted": "#7A6558"
+        "primary": "#8E425A",
+        "secondary": "#D8B98F",
+        "accent": "#D78A9E",
+        "bg": "#FBF6EB",
+        "surface": "#EDE0C9",
+        "text": "#372A23",
+        "muted": "#776354"
       },
       "fonts": {
         "heading": {
-          "family": "Cormorant Garamond",
-          "fallback": "Georgia, serif"
+          "family": "Manrope",
+          "fallback": "Arial, sans-serif"
         },
         "body": {
           "family": "Source Sans 3",
           "fallback": "Arial, sans-serif"
         },
-        "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap"
+        "google_fonts_url": "https://fonts.googleapis.com/css2?family=Manrope&family=Source+Sans+3&display=swap"
       },
       "contrast_axes": {
-        "density": "very spacious",
-        "typography": "light calligraphic serif + clear humanist sans",
-        "hero": "split screen 46/54, framed photograph",
-        "visual_metaphor": "celebration invitation and pastry salon",
-        "section_rhythm": "framed panels and generous pauses",
-        "shape": "crisp corners and delicate inner frames",
-        "motion": "quiet dissolve and deliberate hover"
+        "density": "generous detail, compact hero",
+        "typography": "warm rounded heavy sans",
+        "hero": "split beige canvas, diagonal pastries and baking sketches",
+        "visual_metaphor": "handcrafted bakery table",
+        "section_rhythm": "asymmetric mosaic, product rail, two colorful offer fields",
+        "shape": "medium rounded rectangles, organic cutouts"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "edes-kirakat",
+      "name": "Édes kirakat",
+      "description": "Világos butikcuki málnás rózsaszínnel, bézs alappal és kakaó szöveggel. Színpadi kirakatként megkomponált hero, egymás elé rétegzett sütemények, merész serif, váltogatható süteménynézet és telt, képes kínálati blokkok.",
+      "rationale": "A két referencia élénkebb, bőségesebb kínálati világát hozza, a brief személyes és elegáns karakterével.",
+      "palette": {
+        "primary": "#B33E67",
+        "secondary": "#EAD5B6",
+        "accent": "#E67F9F",
+        "bg": "#FFFDF9",
+        "surface": "#F4DDE3",
+        "text": "#3A2729",
+        "muted": "#7B6264"
+      },
+      "fonts": {
+        "heading": {
+          "family": "DM Serif Display",
+          "fallback": "Georgia, serif"
+        },
+        "body": {
+          "family": "Manrope",
+          "fallback": "Arial, sans-serif"
+        },
+        "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope&display=swap"
+      },
+      "contrast_axes": {
+        "density": "rich boutique display",
+        "typography": "large classic serif, wide hierarchy",
+        "hero": "split display, layered cutouts on pink sculptural podium",
+        "visual_metaphor": "patisserie window and ribbons",
+        "section_rhythm": "interactive showcase, staggered image tiles, alternating two route stories",
+        "shape": "mixed rounded portrait cards and inset gallery stage"
       }
     }
   ],
-  "total": 3
+  "total": 3,
+  "round": 2,
+  "previous_directions_file": "iranyok-elso-kor.json"
 }

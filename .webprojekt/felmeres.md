@@ -81,3 +81,8 @@ A részletes, jóváhagyott menü és szekciósorrend a `brief.md` fájlban tal�
 ## Következő lépés
 
 A jóváhagyott briefből elkészült három különböző kezdőoldal-koncepció: Vasárnapi asztal, Zsályás műhely és Édes szalon. A generálás állapota `prototypes_complete`; az `index.html` választóoldalról mindhárom teljes oldal és mobil előnézet elérhető. Következő lépés a felhasználói visszajelzés és az irány kiválasztása vagy részleteinek ötvözése.
+
+
+## Második koncepciókör, 2026. november 22.
+
+A felhasználó az első három irányt túl egyszerűnek találta; közülük az elsőt kedveli leginkább, de egyiket sem választotta ki. Két képes inspiráció alapján három új, részletgazdagabb, rózsaszín–bézs koncepciót kért. Elkészült a Rózsakrém (4), a Vajrózsa műhely (5) és az Édes kirakat (6), öt új körbevágott DEMO süteményillusztrációval. Az `index.html` a második kört mutatja, a régi választó `index-elso-kor.html` néven is elérhető. A korábbi három koncepció fájljai változatlanok. A következő lépés a felhasználói visszajelzés és az irány vagy annak részleteinek kiválasztása.

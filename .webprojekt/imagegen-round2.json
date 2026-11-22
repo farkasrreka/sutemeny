@@ -1,0 +1,54 @@
+{
+  "tool": "built-in image_gen",
+  "intent": "new DEMO website illustration assets",
+  "transparent_background": true,
+  "prompts": [
+    {
+      "key": "cupcake",
+      "prompt": "Use case: product-mockup. Asset type: premium patisserie website product cutout, a DEMO food illustration for a blush pink and warm beige Hungarian bakery concept. Create one large single vanilla cupcake with generous beautifully sculpted pale strawberry pink buttercream swirl, a small fresh strawberry on top and tiny subtle golden crumbs, warm beige pleated paper cup. Photorealistic high end food advertising texture, perfectly appetizing fine crumb and cream, natural soft studio side light, warm highlights, gentle realistic soft contact shadow only. 3/4 front view at a slightly elevated angle, centered, whole cupcake fully visible with generous transparent margin on every side, fills about 80 percent of square image. Truly transparent background alpha, no plate, no tabletop, no hands, no other food, no text, no logos, no packaging branding, no checkerboard pattern. Separate clean cutout silhouette for layering in HTML over beige or pink. Not an entire website screenshot."
+    },
+    {
+      "key": "cake",
+      "prompt": "Use case: product-mockup. Asset type: photorealistic food cutout used as a DEMO illustration in an elegant playful pink and beige patisserie website. One exquisite triangular strawberry vanilla layer cake slice: three light golden sponge layers, white vanilla cream and pale rose pink strawberry mousse, delicate pink glaze on top, topped with one fresh strawberry and a small cream rosette. Natural detailed sponge texture, refined homemade artisanal appearance, realistic delicious food photography, gentle warm studio light from upper left and very soft unobtrusive contact shadow. 3/4 angle, whole cake slice fully visible, centered in square canvas with 12 percent transparent margins, no plate, no fork, no table, no hands, no extra objects. Genuinely transparent alpha background, no text, no logos, no watermark, no checkerboard. Large sharp premium web asset for layered hero and category cards, not a website mockup."
+    },
+    {
+      "key": "pastries",
+      "prompt": "Use case: product-mockup. Asset type: premium bakery website transparent product cutout, DEMO illustration. A beautiful compact diagonal composition of two golden buttery French pastries: one flaky traditional croissant in front and one pain au chocolat behind, realistic crisp laminated layers, tiny dark chocolate visible at cut end, a few very small pastry crumbs close to the pastries. Entire pair fully visible and centered with generous 12 percent transparent margin, 3/4 slightly elevated front angle. Warm creamy natural studio light from top left, rich golden-brown flaky texture, fine appetizing detail, soft realistic contact shadow, upscale food advertising photography that still feels homemade. Genuinely transparent background alpha, no board, no plate, no table, no hands, no text, no watermarks, no checkerboard. One standalone cutout asset, not a whole web design."
+    },
+    {
+      "key": "savory",
+      "prompt": "Use case: product-mockup. Asset: standalone transparent food cutout for a warm pink and beige Hungarian artisan bakery website, explicitly a DEMO illustration. A neat small cluster of five miniature golden Hungarian cheese scones, pogacsa style: short round flaky savory pastry bites with delicate grated cheese browned on top, a few stacked and two resting next to the stack, authentically homemade but beautifully styled. Entire cluster fully visible, centered in square canvas with clear 12 percent margin. Photorealistic fine layered pastry, gentle warm daylight from upper left, soft subtle contact shadow only immediately below. Genuinely transparent alpha background, no backdrop or brown glow, no plate, no board, no table, no herbs, no hands, no text, no logo, no checkerboard. Premium realistic appetizing food asset for a category card, not a whole website."
+    },
+    {
+      "key": "celebration-cake",
+      "prompt": "Use case: product-mockup. Asset: premium transparent food cutout for a pink and beige artisan patisserie website, a DEMO visual illustration. One small elegant round celebration cake on a very thin plain ivory cake board, whole cake visible, white vanilla buttercream with delicate pale blush pink piped swirls and a few fresh strawberries and raspberries arranged tastefully on top. Refined handcrafted texture and charming homemade feel, restrained decoration, no words and no candles. Three-quarter front angle slightly above top, centered square composition with 12 percent clear margin, photorealistic delicious food advertising, natural creamy soft studio light upper left, tiny soft contact shadow immediately beneath only. Truly transparent alpha background with clean silhouette, no colored background, no glow, no table, no stand, no hands, no packaging, no text, no logos, no watermark, no checkerboard. Separate isolated whole cake web asset, not a web mockup."
+    }
+  ],
+  "assets": [
+    {
+      "key": "cupcake",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-b35a28ae-ab38-41e1-ae61-9fcccff7c051.png",
+      "destination": "images/round2/cupcake.png"
+    },
+    {
+      "key": "cake",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-c42b6fcc-f471-44f8-9eca-edd3e056ef0a.png",
+      "destination": "images/round2/cake.png"
+    },
+    {
+      "key": "pastries",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-409bd133-963b-4d2d-a365-f121341ba58a.png",
+      "destination": "images/round2/pastries.png"
+    },
+    {
+      "key": "savory",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-f448bec8-c9c5-4810-b04d-9a4e5cb3e7ca.png",
+      "destination": "images/round2/savory.png"
+    },
+    {
+      "key": "celebration-cake",
+      "source": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-d08eb13c-1167-4087-b00d-7e5fab7b7d5b.png",
+      "destination": "images/round2/celebration-cake.png"
+    }
+  ]
+}
