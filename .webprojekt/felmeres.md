@@ -86,3 +86,8 @@ A jóváhagyott briefből elkészült három különböző kezdőoldal-koncepci�
 ## Második koncepciókör, 2026. november 22.
 
 A felhasználó az első három irányt túl egyszerűnek találta; közülük az elsőt kedveli leginkább, de egyiket sem választotta ki. Két képes inspiráció alapján három új, részletgazdagabb, rózsaszín–bézs koncepciót kért. Elkészült a Rózsakrém (4), a Vajrózsa műhely (5) és az Édes kirakat (6), öt új körbevágott DEMO süteményillusztrációval. Az `index.html` a második kört mutatja, a régi választó `index-elso-kor.html` néven is elérhető. A korábbi három koncepció fájljai változatlanok. A következő lépés a felhasználói visszajelzés és az irány vagy annak részleteinek kiválasztása.
+
+
+## Irányválasztás, 2026. november 23.
+
+A felhasználó a Rózsakrém változatot választotta (második kör, első kártya; belső azonosító: 4). A további munka alapja a `koncepcio-4-rozsakrem.html`, Fraunces és DM Sans betűkkel, rózsaszín–bézs felületekkel és gazdag süteménykompozícióval. A választás a briefben és az állapotban rögzítve, az indexen megjelölve. A további koncepcióválasztás lezárult; a többi terv előzményként megmarad.

@@ -2,14 +2,28 @@
 
 **Állapot:** jóváhagyott tervezési alap — 2026. november 21.
 **Dátum:** 2026. november 21.
+**Utolsó döntés:** Rózsakrém irány kiválasztva, 2026. november 23.
 **Projekt:** kézműves süteményes vállalkozás új, magyar nyelvű weboldala.
 **Munkanév:** Vaj & Morzsa — nem végleges márkanév.
 
 Forrás: a hozott `codex_sutemenyes_weboldal_brief_v1.md`, a `suti_weboldal_3_latvanyterv.html`, valamint a tervezési beszélgetés. A felhasználó két döntést rögzített: a két vásárlói kör egyformán fontos; a nyitórész B, osztott elrendezésű legyen. A teljes briefet, benne a tervezői szöveg- és szekciójavaslatokkal, 2026. november 21-én jóváhagyta. A külön megjelölt végleges tartalmak és üzleti adatok továbbra is elkészítendők.
 
+## Kiválasztott vizuális irány (2026. november 23.)
+
+A felhasználó a második koncepciókör első változatát, a **Rózsakrém** irányt választotta. Belső azonosítója 4; forrása: `../koncepcio-4-rozsakrem.html`. A további oldalak és a vizuális rendszer ebből a megjelenésből készüljenek, a meglévő üzleti és működési követelményekkel.
+
+- Krémes rózsaszín és meleg bézs felületek, málnás gombok, kakaós szövegszín.
+- Fraunces címsorok és DM Sans törzsszöveg.
+- Nagy, körbevágott süteménykompozíció, puha lekerekítések, átfedő alkalomválasztó és képes kategóriák.
+- Két egyenrangú útvonal: sütiboxok és esküvők/rendezvények.
+- A Rózsakrém a koncepció neve; a vállalkozás neve továbbra is a Vaj & Morzsa munkanév.
+- A kiválasztás a vizuális irányra vonatkozik. A jelölt DEMO képek, a hiányzó valós üzleti adatok és a későbbi funkciók állapota nem változik.
+
+Ez a döntés elsőbbséget élvez a korábbi koncepcióválasztási és általános vizuális javaslatokkal szemben. A többi prototípus összehasonlítási előzményként megmarad.
+
 ## Felhasználói vizuális pontosítás, második koncepciókör (2026. november 22.)
 
-Az első három koncepció túl egyszerűnek bizonyult; közülük az első áll legközelebb a kívánt hangulathoz, de egyik sincs kiválasztva. A felhasználó két képes inspirációt adott és újabb három, ezekhez hasonló koncepciót kért. Kifejezett színpreferencia a rózsaszín és a bézs együtt.
+Az első három koncepció túl egyszerűnek bizonyult; közülük az első áll legközelebb a kívánt hangulathoz, de az első körből egyik sem lett kiválasztva. A felhasználó két képes inspirációt adott és újabb három, ezekhez hasonló koncepciót kért. Kifejezett színpreferencia a rózsaszín és a bézs együtt.
 
 **Ez a pontosítás felülírja az alábbi eredeti brief vizuális visszafogottságát ott, ahol ütköznek:** több süteménykép, nagy körbevágott termékkompozíciók, rétegzett nyitórész, puha kártyák, változatos képes kínálati mozaik és több kézműves részlet szükséges. Nem elegendő a korábbi oldalakat rózsaszínre színezni. A B nyitórész alapja (bal szöveg, jobb süteménykompozíció; mobilon szöveg és két CTA a kép előtt), a két célcsoport azonos fontossága és minden üzleti/működési követelmény megmarad.
 
@@ -47,10 +61,10 @@ Az első három koncepció túl egyszerűnek bizonyult; közülük az első áll
 
 ### Font-megkötések
 
-- **Kötelező font:** nincs — a designer választ a koncepcióhoz illő, magyar ékezeteket jól kezelő betűket.
+- **Kiválasztott fontpáros:** Fraunces a címsorokhoz, DM Sans a törzsszöveghez és a kezelőfelülethez, a Rózsakrém prototípus szerint.
 - **Kiindulási karakter:** elegáns serif címsorok, könnyen olvasható sans-serif törzsszöveg.
 
-> A végleges paletta és a konkrét fontok a koncepció kidolgozásakor dőlnek el, a fenti meleg, otthonos irányon belül.
+> A további kidolgozás vizuális forrása a kiválasztott Rózsakrém HTML. A korábban megadott paletta kiindulási előzmény; a kiválasztott prototípus tényleges CSS-színei és komponensei az irányadók.
 
 ### Vizuális stílus
 

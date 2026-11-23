@@ -16,3 +16,8 @@ Három új, önálló HTML kezdőoldal, helyi generált DEMO képekkel és megl�
 
 ## Minőségi cél
 A referenciák vizuális gazdagságát kell hozni, önálló kompozíciókkal. A három irány tipográfiában, képkompozícióban, kártyaritmusban és az interaktív részben is különbözzön. Ne legyen három korábbi sablon átszínezve. A kód saját CSS-sel és JS-sel, CDN nélkül is használható; a Tailwind csak opcionális támogatás.
+
+
+## Irányválasztás, 2026. november 23.
+
+A felhasználó a Rózsakrém változatot választotta (második kör, első kártya; belső azonosító: 4). A további munka alapja a `koncepcio-4-rozsakrem.html`, Fraunces és DM Sans betűkkel, rózsaszín–bézs felületekkel és gazdag süteménykompozícióval. A választás a briefben és az állapotban rögzítve, az indexen megjelölve. A további koncepcióválasztás lezárult; a többi terv előzményként megmarad.

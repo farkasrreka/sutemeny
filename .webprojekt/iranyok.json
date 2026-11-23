@@ -33,7 +33,8 @@
         "visual_metaphor": "pink cream patisserie",
         "section_rhythm": "overlapping planner, category row, mixed editorial and product grid",
         "shape": "wide rounded panels and soft cards"
-      }
+      },
+      "selected": true
     },
     {
       "id": 5,
@@ -68,7 +69,8 @@
         "visual_metaphor": "handcrafted bakery table",
         "section_rhythm": "asymmetric mosaic, product rail, two colorful offer fields",
         "shape": "medium rounded rectangles, organic cutouts"
-      }
+      },
+      "selected": false
     },
     {
       "id": 6,
@@ -103,10 +105,12 @@
         "visual_metaphor": "patisserie window and ribbons",
         "section_rhythm": "interactive showcase, staggered image tiles, alternating two route stories",
         "shape": "mixed rounded portrait cards and inset gallery stage"
-      }
+      },
+      "selected": false
     }
   ],
   "total": 3,
   "round": 2,
-  "previous_directions_file": "iranyok-elso-kor.json"
+  "previous_directions_file": "iranyok-elso-kor.json",
+  "selected_direction_id": 4
 }
