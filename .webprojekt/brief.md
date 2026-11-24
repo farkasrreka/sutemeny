@@ -2,11 +2,21 @@
 
 **Állapot:** jóváhagyott tervezési alap — 2026. november 21.
 **Dátum:** 2026. november 21.
-**Utolsó döntés:** Rózsakrém irány kiválasztva, 2026. november 23.
+**Utolsó döntés:** Rózsakrém fejlécének és alkalomválasztójának pontosítása, 2026. november 24.
 **Projekt:** kézműves süteményes vállalkozás új, magyar nyelvű weboldala.
 **Munkanév:** Vaj & Morzsa — nem végleges márkanév.
 
 Forrás: a hozott `codex_sutemenyes_weboldal_brief_v1.md`, a `suti_weboldal_3_latvanyterv.html`, valamint a tervezési beszélgetés. A felhasználó két döntést rögzített: a két vásárlói kör egyformán fontos; a nyitórész B, osztott elrendezésű legyen. A teljes briefet, benne a tervezői szöveg- és szekciójavaslatokkal, 2026. november 21-én jóváhagyta. A külön megjelölt végleges tartalmak és üzleti adatok továbbra is elkészítendők.
+
+## Fejléc és alkalomválasztó pontosítása (2026. november 24.)
+
+- Fejléc menüpontjai: **Sütemények**, **Sütiboxok**, **Esküvők és rendezvények**.
+- A fejléc jobb oldali kiemelt gombja: **Rendelés és átvétel**. A külön Aggtelek és Miskolc fejlécgomb elmarad. Keskeny nézetben a kiemelt gomb a lenyitható menü része.
+- A nyitórész alatti választó címe: **Milyen alkalomra szeretnél sütit?**
+- A lenyitható lista elemei, sorrendben: **szülinapra**, **vendégségbe viszem**, **esküvő**, **egyéb rendezvény**, **csakúgy**.
+- Az alkalomválasztóban nincs átvételi mező; a választó alatti gomb felirata: **Nézzük a lehetőségeket**.
+- A választott alkalom átkerül a megfelelő DEMO űrlapba: szülinap, vendégség és csakúgy → sütibox; esküvő és egyéb rendezvény → rendezvényes ajánlatkérés. Az átvétel a későbbi űrlapon továbbra is megadható.
+- A jelenlegi hero főcímhez új szövegjavaslatok készülnek. A végleges főcím kiválasztása még nyitott.
 
 ## Kiválasztott vizuális irány (2026. november 23.)
 
