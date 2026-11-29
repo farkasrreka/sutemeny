@@ -1,2 +1,5 @@
 .DS_Store
 .webprojekt/qa/
+__pycache__/
+*.pyc
+/public/
