@@ -2,11 +2,25 @@
 
 **Állapot:** jóváhagyott tervezési alap — 2026. november 21.
 **Dátum:** 2026. november 21.
-**Utolsó döntés:** Tegező, E/1 márkahang, szövegpontosítások és rendezvényes határidő, 2026. november 29.
+**Utolsó döntés:** Képes kategória-aloldalak, részletes rendelési űrlap és saját esküvői galéria, 2026. november 29.
 **Projekt:** kézműves süteményes vállalkozás új, magyar nyelvű weboldala.
 **Munkanév:** Vaj & Morzsa — nem végleges márkanév.
 
 Forrás: a hozott `codex_sutemenyes_weboldal_brief_v1.md`, a `suti_weboldal_3_latvanyterv.html`, valamint a tervezési beszélgetés. A felhasználó két döntést rögzített: a két vásárlói kör egyformán fontos; a nyitórész B, osztott elrendezésű legyen. A teljes briefet, benne a tervezői szöveg- és szekciójavaslatokkal, 2026. november 21-én jóváhagyta. A külön megjelölt végleges tartalmak és üzleti adatok továbbra is elkészítendők.
+
+## Kínálati aloldalak, rendelés és saját fotók (2026. november 29.)
+
+- A főoldal öt kategóriája külön aloldalt nyit, modal helyett: `edes-sutemenyek.html`, `sos-sutemenyek.html`, `tortak.html`, `eskuvoi-desszertek.html`, `unnepi-finomsagok.html`. A teljes kínálat: `sutemenyek.html`.
+- A kategóriák képes kínálatot és hozzájuk illő rendelési CTA-t kapnak. A konkrét termék mellől indított igényben az adott termék előre ki van választva.
+- A `rendeles.html` közös, teljes oldalas űrlap: több süteményfajta külön darabszámmal, további elképzelés, alkalom, dátum, átvétel, név és legalább egy kapcsolattartási adat. Tortánál a szeletszám is megadható. Rendezvénynél létszám, helyszín és kérhető tálalási/dekorációs kiegészítők is szerepelnek.
+- A sütibox útvonal megőrzi a 12/24/36 darabos kapacitást, a legalább két fajtát és a fajtánként legalább 6 darabos minimumot. A 7 napos / rendezvénynél egy naptári hónapos határidő minden útvonalon érvényes.
+- Az összes űrlap mellett: **+36 30 382 8353**, **sutisuti@gmail.com** (kifejezetten átmeneti cím), valamint név nélkül, kizárólag Messenger-ikonnal a `maria.juhasz.33483` profil üzenetküldési hivatkozása. Mobilon az elérhetőségekhez közvetlen ugróhivatkozás is vezet.
+- A felhasználó megerősítette, hogy a `weboldalra süti képek` mappa termékei rendelhetők, a fájlnevek nevei használhatók. A „torta” fájlnevű képek leíró címe: krémmel díszített torta / egyedi formatorta; ízeket vagy árakat nem találunk ki.
+- A megerősített sós kínálat: **Sajtos pogácsa**, **Sajtos tallér**, **Sajtos perec**, **Sajtos rúd**, **Pizzás csiga**, **Sonkás-sajtkrémes csiga**. Saját fotó hiányában ezekhez egyértelműen jelölt, rajzos illusztráció tartozik.
+- Az `esküvő süti képek` mappa 11 képe egy valódi esküvőn készült. Az esküvői aloldalon külön referencia-galériában szerepelnek; nem kapnak kitalált eseménynevet vagy ügyféltörténetet.
+- Kiegészítők szövege: „A képeken látható tálcák, kínálók, tortaállványok és dekorációs elemek igény szerint kérhetők. Ezeket az esemény után vissza kell adnod; az átadás és a visszahozatal részleteit előre egyeztetem veled.” Díjat vagy kauciót nem állítunk.
+- Általános fotótájékoztatás: „A fényképeken 100%-ban a saját süteményeimet láthatod. Az utómunkához minimális AI-segítséget használtam, főként a háttér vagy a zavaró elemek módosítására.” Ez a felhasználó által kért állítás. A kiválasztott főoldal és az új aloldalak korábbi termék-mintaképeit saját fotók váltják; a sós illusztrációk rajzként vannak megjelölve. A korábbi koncepciók történeti forrásként változatlanul megmaradnak.
+- A munka továbbra is helyi, kipróbálható prototípus. Az űrlap csak helyi összesítést készít; nem küld és nem tárol rendelést. A valódi beküldés és háttérrendszer külön munkafázis.
 
 ## Márkahang, szövegek és határidők pontosítása (2026. november 29.)
 
@@ -111,9 +125,9 @@ Az alábbiak az első éles oldal tervezett felületei. A következő fejleszté
 ### Süteményeink
 
 - **Célja:** böngészhetővé tenni a választékot és segíteni az érdeklődő választását.
-- **Szekciók:** rövid bevezető; kategóriaszűrők; képes galéria; rövid termékleírást megjelenítő panel; átjárás a sütiboxokhoz és a rendezvényes ajánlatkéréshez; jól elérhető termékinformációk.
+- **Szekciók:** rövid bevezető; külön képes kategória-aloldalak; termékenkénti rendelési CTA és előre kitöltött választás; átjárás a sütiboxokhoz és a rendezvényes ajánlatkéréshez; jól elérhető termékinformációk.
 - **Kategóriák:** édes sütemények, sós sütemények, torták, esküvői desszertek, ünnepi finomságok.
-- **Tartalom állapota:** kategóriák ismertek; valódi terméknevek, leírások, fotók és az elérhető kínálat átadandó. Külön termék-adatlap nem szükséges.
+- **Tartalom állapota:** a feltöltött saját termékfotók nevei és rendelhetősége, valamint a hat sós sütemény neve megerősítve. Saját sós termékfotók, részletes összetevők és allergénadatok még szükségesek. Külön termék-adatlap nem szükséges.
 
 ### Sütiboxok
 
@@ -132,7 +146,7 @@ Az alábbiak az első éles oldal tervezett felületei. A következő fejleszté
 
 - **Célja:** érthetően bemutatni a rendelés véglegesítését és a személyes egyeztetés lehetőségeit.
 - **Szekciók:** rendelés menete; sütiboxnál legalább 7 napos, esküvőnél és egyéb rendezvénynél minimum egy hónapos előrendelés; átvétel és szállítás; fizetés és esetleges előleg; igazolt elérhetőségek; moderált vélemény beküldése; tájékoztatók hivatkozásai.
-- **Tartalom állapota:** a folyamat alapjai ismertek; valós telefonszám, e-mail, közösségi linkek, pontos átvételi adatok és előlegfeltételek átadandók.
+- **Tartalom állapota:** telefonszám és Messenger-profil megadva, az e-mail-cím átmeneti. Végleges e-mail-cím, pontos átvételi adatok és előlegfeltételek még szükségesek.
 
 ### Allergén- és termékinformációk
 
@@ -168,7 +182,7 @@ Jelenleg nincs külön meghatározott v2-oldal. Blog, vásárlói fiók, online 
 
 - **Használatra kész:** az eredeti részletes fejlesztési brief; működési szabályok; kategóriák; a két célcsoport egyenlő prioritása; a B nyitóelrendezés választása.
 - **Elkészítendő:** végleges név és logó; webszövegek; tényleges termék- és boxkínálat; boxba választható sütik listája; fix boxárak; saját fotók; elérhetőségek; igazolt átvételi helyek és időpontok; előleg- és szállítási feltételek; termék-, allergén-, vállalkozói és adatkezelési információk.
-- **Meglévő assetek a mappában:** a három HTML-elrendezés és azok ideiglenes távoli mintaképei, valamint beágyazott rajzos helyettesítői. Külön saját fotó vagy logófájl nincs átadva.
+- **Meglévő assetek a mappában:** a korábbi elrendezések és illusztrációk mellett a `weboldalra süti képek` saját termékfotói és az `esküvő süti képek` 11 valódi esküvői felvétele. A webes másolatok az `images/kinalat/` mappában vannak; az eredeti képek megmaradnak.
 - **Feltételes tartalom:** saját referenciák és valódi vásárlói vélemények. Hiányukban az ezekre épülő szekciók nem jelennek meg üresen.
 - **Prototípus-helyőrzők:** egyértelmű DEMO jelöléssel használhatók. Valósnak látszó terméknevet, árat, címet, elérhetőséget vagy véleményt nem találunk ki. Az eredeti brief miskolci DEMO adatai nem megerősített üzleti adatok.
 

@@ -23,5 +23,18 @@
   "selected_direction_id": 4,
   "selected_direction_name": "Rózsakrém",
   "selected_prototype_file": "koncepcio-4-rozsakrem.html",
-  "selected_at": "2026-11-23"
+  "selected_at": "2026-11-23",
+  "catalog_pages": [
+    "sutemenyek.html",
+    "edes-sutemenyek.html",
+    "sos-sutemenyek.html",
+    "tortak.html",
+    "eskuvoi-desszertek.html",
+    "unnepi-finomsagok.html"
+  ],
+  "order_page": "rendeles.html",
+  "last_updated": "2026-11-29",
+  "catalog_confirmed": true,
+  "contact_email_temporary": true,
+  "wedding_photo_count": 11
 }

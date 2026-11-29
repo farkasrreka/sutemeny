@@ -1,0 +1,279 @@
+{
+  "catalogConfirmed": true,
+  "contacts": {
+    "phone": "+36303828353",
+    "email": "sutisuti@gmail.com",
+    "facebook": "https://m.me/maria.juhasz.33483",
+    "emailTemporary": true
+  },
+  "products": [
+    {
+      "id": "pisztacias-malnas-mascarpone",
+      "name": "Pisztáciás-málnás mascarpone szelet",
+      "image": "images/kinalat/pisztacias-malnas-mascarpone.jpg",
+      "categories": [
+        "edes",
+        "eskuvo"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "holabda",
+      "name": "Hólabda",
+      "image": "images/kinalat/holabda.jpg",
+      "categories": [
+        "edes",
+        "unnepi",
+        "eskuvo"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "linzer-karika",
+      "name": "Linzerkarika",
+      "image": "images/kinalat/linzer-karika.jpg",
+      "categories": [
+        "edes",
+        "unnepi",
+        "eskuvo"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "charlotte-szelet",
+      "name": "Charlotte-szelet",
+      "image": "images/kinalat/charlotte-szelet.jpg",
+      "categories": [
+        "edes"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "dinnye",
+      "name": "Dinnye",
+      "image": "images/kinalat/dinnye.jpg",
+      "categories": [
+        "edes",
+        "unnepi"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "borzas-morzsa",
+      "name": "Borzas morzsa",
+      "image": "images/kinalat/borzas-morzsa.jpg",
+      "categories": [
+        "edes"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "opera-szelet",
+      "name": "Opera szelet",
+      "image": "images/kinalat/opera-szelet.jpg",
+      "categories": [
+        "edes",
+        "eskuvo"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "lagzis-barack",
+      "name": "Lagzis barack",
+      "image": "images/kinalat/lagzis-barack.jpg",
+      "categories": [
+        "edes",
+        "eskuvo",
+        "unnepi"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "pacman-kedvence",
+      "name": "Pacman kedvence",
+      "image": "images/kinalat/pacman-kedvence.jpg",
+      "categories": [
+        "edes"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "mini-sajttorta",
+      "name": "Pisztáciás-málnás mini sajttorta",
+      "image": "images/kinalat/mini-sajttorta.jpg",
+      "categories": [
+        "edes",
+        "eskuvo"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "epres-mousse",
+      "name": "Tükörglazúros epres mousse monodesszert",
+      "image": "images/kinalat/epres-mousse.jpg",
+      "categories": [
+        "edes",
+        "eskuvo"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "sajtipajti",
+      "name": "Sajtipajti",
+      "image": "images/kinalat/sajtipajti.jpg",
+      "categories": [
+        "edes"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "kremes-torta",
+      "name": "Krémmel díszített torta",
+      "image": "images/kinalat/kremes-torta.jpg",
+      "categories": [
+        "torta"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "formatorta",
+      "name": "Egyedi formatorta",
+      "image": "images/kinalat/formatorta.jpg",
+      "categories": [
+        "torta"
+      ],
+      "unit": "db",
+      "illustration": false
+    },
+    {
+      "id": "sajtos-pogacsa",
+      "name": "Sajtos pogácsa",
+      "image": "images/kinalat/sajtos-pogacsa.svg",
+      "categories": [
+        "sos"
+      ],
+      "unit": "db",
+      "illustration": true
+    },
+    {
+      "id": "sajtos-taller",
+      "name": "Sajtos tallér",
+      "image": "images/kinalat/sajtos-taller.svg",
+      "categories": [
+        "sos"
+      ],
+      "unit": "db",
+      "illustration": true
+    },
+    {
+      "id": "sajtos-perec",
+      "name": "Sajtos perec",
+      "image": "images/kinalat/sajtos-perec.svg",
+      "categories": [
+        "sos"
+      ],
+      "unit": "db",
+      "illustration": true
+    },
+    {
+      "id": "sajtos-rud",
+      "name": "Sajtos rúd",
+      "image": "images/kinalat/sajtos-rud.svg",
+      "categories": [
+        "sos"
+      ],
+      "unit": "db",
+      "illustration": true
+    },
+    {
+      "id": "pizzas-csiga",
+      "name": "Pizzás csiga",
+      "image": "images/kinalat/pizzas-csiga.svg",
+      "categories": [
+        "sos"
+      ],
+      "unit": "db",
+      "illustration": true
+    },
+    {
+      "id": "sonkas-sajtkremes-csiga",
+      "name": "Sonkás-sajtkrémes csiga",
+      "image": "images/kinalat/sonkas-sajtkremes-csiga.svg",
+      "categories": [
+        "sos"
+      ],
+      "unit": "db",
+      "illustration": true
+    }
+  ],
+  "weddingGallery": [
+    {
+      "src": "images/kinalat/eskuvo-01.jpg",
+      "source": "esküvő süti képek/R&amp;G(24).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-02.jpg",
+      "source": "esküvő süti képek/R&amp;G(25).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-03.jpg",
+      "source": "esküvő süti képek/R&amp;G(26).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-04.jpg",
+      "source": "esküvő süti képek/R&amp;G(27).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-05.jpg",
+      "source": "esküvő süti képek/R&amp;G(28).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-06.jpg",
+      "source": "esküvő süti képek/R&amp;G(30).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-07.jpg",
+      "source": "esküvő süti képek/R&amp;G(31).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-08.jpg",
+      "source": "esküvő süti képek/R&amp;G(33).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-09.jpg",
+      "source": "esküvő süti képek/R&amp;G(34).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-10.jpg",
+      "source": "esküvő süti képek/R&amp;G(35).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    },
+    {
+      "src": "images/kinalat/eskuvo-11.jpg",
+      "source": "esküvő süti képek/R&amp;G(36).jpg",
+      "alt": "Saját sütemények desszertasztalon, valódi esküvőn"
+    }
+  ]
+}
