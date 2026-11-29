@@ -2,11 +2,21 @@
 
 **Állapot:** jóváhagyott tervezési alap — 2026. november 21.
 **Dátum:** 2026. november 21.
-**Utolsó döntés:** Rózsakrém fejlécének és alkalomválasztójának pontosítása, 2026. november 24.
+**Utolsó döntés:** Tegező, E/1 márkahang, szövegpontosítások és rendezvényes határidő, 2026. november 29.
 **Projekt:** kézműves süteményes vállalkozás új, magyar nyelvű weboldala.
 **Munkanév:** Vaj & Morzsa — nem végleges márkanév.
 
 Forrás: a hozott `codex_sutemenyes_weboldal_brief_v1.md`, a `suti_weboldal_3_latvanyterv.html`, valamint a tervezési beszélgetés. A felhasználó két döntést rögzített: a két vásárlói kör egyformán fontos; a nyitórész B, osztott elrendezésű legyen. A teljes briefet, benne a tervezői szöveg- és szekciójavaslatokkal, 2026. november 21-én jóváhagyta. A külön megjelölt végleges tartalmak és üzleti adatok továbbra is elkészítendők.
+
+## Márkahang, szövegek és határidők pontosítása (2026. november 29.)
+
+- A teljes kiválasztott weboldal tegező; a készítő egyes szám első személyben szólal meg, a felugró kategórialeírásokban és űrlapokban is. Példák: „dolgozom”, „elkészítem”, „átadom”, „velem”. A látogatót és a készítőt közösen megszólító, korábban kért „Nézzük a lehetőségeket” CTA megmarad.
+- Hero felirat: **Finom, friss, hazai**. Leírás: **Kézzel készített sütemények, desszertek és torták, bármilyen alkalomra, egyedileg tervezve.** A főcím kiválasztása továbbra is nyitott.
+- Kínálati szekció címe: **Mi legyen a desszert?** Bemutatkozás alatti CTA: **Kapcsolatfelvétel**.
+- A rendelés első lépése: **Mondd el, mit szeretnél**. Leírása: **Válassz alkalmat és időpontot. Ezek alapján indulhat a részletes egyeztetés.**
+- A korábbi legalább 7 napos előrendelés a sütiboxokra érvényes. **Esküvő és egyéb rendezvény előtt minimum egy hónappal kell jelezni a szándékot.** Ez a szövegben és a DEMO dátummezőben is érvényes. A hónap naptári hónapot jelent; rövidebb következő hónapnál annak utolsó napja a legkorábbi dátum.
+- Az egyeztetés üzenetben is történhet. A „személyesen” kitétel elmarad a miskolci hely és időpont egyeztetéséből; a tényleges személyes átvétel megnevezése megmarad.
+- A korábbi, összehasonlításra megőrzött koncepciók történeti változatok; az új szövegek a kiválasztott Rózsakrém oldalon érvényesek.
 
 ## Fejléc és alkalomválasztó pontosítása (2026. november 24.)
 
@@ -56,7 +66,7 @@ Az első három koncepció túl egyszerűnek bizonyult; közülük az első áll
 ## Márkahang és tónus
 
 - **Személyiség:** meleg, gondos, visszafogottan elegáns.
-- **Tónus:** közvetlen, tegező, egyszerű és segítőkész; a rendelési feltételeket világosan mondja el.
+- **Tónus:** közvetlen, tegező, egyszerű és segítőkész; a készítő E/1-ben beszél magáról, a rendelési feltételeket világosan mondja el. Az egyeztetés üzenetben is lehetséges.
 - **Ilyenek vagyunk:** házias ízek; igényes tálalás; személyes egyeztetés; átlátható választás és rendelési menet.
 - **Ilyenek NEM vagyunk:** távolságtartó luxusmárka; túlzsúfolt akciós webshop; túlzó állításokra épülő vállalkozás.
 - **Szövegírási alap:** az elegáns megjelenés mellett az elérhetőség és az otthonosság maradjon érezhető. A forrásban említett elérhető árakból nem következik igazolható ár-összehasonlítás vagy kitalálható konkrét ár.
@@ -121,7 +131,7 @@ Az alábbiak az első éles oldal tervezett felületei. A következő fejleszté
 ### Rendelés és kapcsolat
 
 - **Célja:** érthetően bemutatni a rendelés véglegesítését és a személyes egyeztetés lehetőségeit.
-- **Szekciók:** rendelés menete; legalább 7 napos előrendelés; átvétel és szállítás; fizetés és esetleges előleg; igazolt elérhetőségek; moderált vélemény beküldése; tájékoztatók hivatkozásai.
+- **Szekciók:** rendelés menete; sütiboxnál legalább 7 napos, esküvőnél és egyéb rendezvénynél minimum egy hónapos előrendelés; átvétel és szállítás; fizetés és esetleges előleg; igazolt elérhetőségek; moderált vélemény beküldése; tájékoztatók hivatkozásai.
 - **Tartalom állapota:** a folyamat alapjai ismertek; valós telefonszám, e-mail, közösségi linkek, pontos átvételi adatok és előlegfeltételek átadandók.
 
 ### Allergén- és termékinformációk
@@ -150,7 +160,7 @@ Jelenleg nincs külön meghatározott v2-oldal. Blog, vásárlói fiók, online 
 | Kínálati ízelítő | Valós kínálathoz kapcsolódó kategóriák és kevés saját kép | „Összes sütemény” | Kategóriák ismertek; tartalom átadandó |
 | Szezonális kiemelés — feltételes | Aktív kampány címe, rövid szövege, képe, aktuális boxai | A kampányhoz tartozó sütiboxok | Csak valódi, aktív kampánynál jelenik meg |
 | Rövid bemutatkozás | Személyes, néhány mondatos történet; saját kép, ha van | Szükség esetén kapcsolat | Megírandó; külön hosszú oldal nem készül |
-| Rendelés és átvétel | 3 lépés: igény leadása → személyes egyeztetés és visszaigazolás → elkészítés és átadás; minimum 7 nap; körzet | „Rendelési tudnivalók” | Folyamat ismert; pontos átvételi adatok átadandók |
+| Rendelés és átvétel | 3 lépés: igény leadása → részletes egyeztetés és visszaigazolás → elkészítés és átadás; sütiboxnál minimum 7 nap, esküvőnél és rendezvénynél minimum egy hónap; körzet | „Rendelési tudnivalók” | Folyamat ismert; pontos átvételi adatok átadandók |
 | Vásárlói vélemények — feltételes | Valódi, közzétehető, jóváhagyott vélemények | Nem kötelező | Jelenleg nincs átadott tartalom; addig a szekció kimarad |
 | Záró blokk és lábléc | Két vásárlói útvonal ismétlése, valós elérhetőségek, termékinformációk és tájékoztatók | „Sütiboxok”; „Ajánlatot kérek” | Kapcsolati és tájékoztató tartalom átadandó |
 
@@ -179,7 +189,7 @@ Jelenleg nincs külön meghatározott v2-oldal. Blog, vásárlói fiók, online 
 - Egyedi kapacitások kezdetben: 12, 24, 36 darab. Legalább kétféle sütemény, választott fajtánként legalább 6 darab, utána egyesével emelhető mennyiség; az összeg pontosan egyezzen a kapacitással. A 12 darabos box 6+6; a 24 darabosban például 6+7+11 is érvényes.
 - A felület megmutatja az aktuális mennyiséget, a hátralévő helyet és a szabályokat. Hibás összeállítás nem küldhető el. Csak boxhoz engedélyezett, aktív és elérhető sütemény választható.
 - Regisztráció nélküli, a rendeléstípushoz igazított űrlapok, a szükséges személyes és kapcsolattartási adatokkal, dátummal, átvételi móddal és megjegyzéssel.
-- Minimum 7 napos előrendelés, `Europe/Budapest` időzóna, tiltott napok és szünetek ellenőrzése a kliensen és a szerveren is.
+- Sütiboxnál minimum 7 napos, esküvőnél és egyéb rendezvénynél minimum egy naptári hónapos előrendelés, `Europe/Budapest` időzóna, tiltott napok és szünetek ellenőrzése a kliensen és a szerveren is. Rövidebb következő hónapnál annak utolsó napja a legkorábbi dátum.
 - A működő háttérrendszerben a kérés az adminba kerül; a vásárló beérkezési értesítést, a vállalkozó e-mail-értesítést kap. Az elfogadás külön, személyes egyeztetést követő lépés.
 - Fizetés készpénzzel vagy banki átutalással; nagyobb rendelésnél egyeztetett előleg. Online kártyás fizetés nincs.
 
