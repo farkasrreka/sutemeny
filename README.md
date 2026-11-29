@@ -20,6 +20,8 @@ python3 .webprojekt/build-rozsakrem.py
 
 ## Megosztható webhely
 
+Előnézet: [farkasrreka.github.io/sutemeny](https://farkasrreka.github.io/sutemeny/).
+
 A GitHub Pages workflow a `main` ágra történő feltöltéskor automatikusan elkészíti a `public/` mappát, ellenőrzi a hivatkozásokat, és ezt a csomagot publikálja.
 
 ```sh

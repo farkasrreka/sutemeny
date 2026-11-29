@@ -36,5 +36,8 @@
   "last_updated": "2026-11-29",
   "catalog_confirmed": true,
   "contact_email_temporary": true,
-  "wedding_photo_count": 11
+  "wedding_photo_count": 11,
+  "github_repository": "https://github.com/farkasrreka/sutemeny",
+  "public_preview_url": "https://farkasrreka.github.io/sutemeny/",
+  "publishing_method": "GitHub Pages / GitHub Actions / generated public directory"
 }
