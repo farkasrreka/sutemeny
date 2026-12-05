@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import re
 import shutil
+import hashlib
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / 'public'
@@ -83,16 +84,29 @@ def build():
     for photo in catalog.get('weddingGallery', []):
         assets.add(resolve_local(photo['src'], ROOT))
 
+    # Új CSS/JS-tartalom új fájlnevet kap, így a böngésző nem tartja meg a régi verziót.
+    asset_paths = {}
+    for source in assets:
+        relative = source.relative_to(ROOT)
+        if source.suffix.lower() in {'.css', '.js'}:
+            digest = hashlib.sha256(source.read_bytes()).hexdigest()[:12]
+            relative = relative.with_name(f'{relative.stem}.{digest}{relative.suffix}')
+        asset_paths[source] = relative
+
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)  # Csak az automatikusan generált, Gitből kizárt kimenet.
     OUTPUT.mkdir()
     for filename, text in html_pages.items():
+        for source, relative in asset_paths.items():
+            original = source.relative_to(ROOT).as_posix()
+            if original != relative.as_posix():
+                text = text.replace(original, relative.as_posix())
         (OUTPUT / filename).write_text(text)
     for source in assets:
         relative = source.relative_to(ROOT)
         if relative.parts[0] not in {'assets', 'images', 'fonts'}:
             raise ValueError(f'Nem webes eszköz a csomagban: {relative}')
-        dest = OUTPUT / relative
+        dest = OUTPUT / asset_paths[source]
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, dest)
     (OUTPUT / '.nojekyll').write_text('')
