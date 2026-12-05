@@ -85,6 +85,7 @@
   const result = get('order-summary');
   const error = get('form-error');
   const byId = new Map(products.map(p => [p.id, p]));
+  const productImage = product => category === 'eskuvo' ? product.originalImage || product.image : product.image;
   const eventOrder = () => isEventKind || ['wedding', 'event'].includes(get('order-occasion').value);
 
   function refreshDates() {
@@ -127,7 +128,7 @@
     row.className = 'order-row';
     const photo = document.createElement('img');
     photo.alt = '';
-    photo.src = candidates[0]?.image || 'images/kinalat/holabda.jpg';
+    photo.src = candidates[0] ? productImage(candidates[0]) : 'images/kinalat/holabda.jpg';
     const label = document.createElement('label');
     label.append(document.createTextNode(isCake ? 'Milyen tortát?' : 'Milyen süteményt?'));
     const select = document.createElement('select');
@@ -160,7 +161,7 @@
     customLabel.append(custom);
     select.addEventListener('change', () => {
       const product = byId.get(select.value);
-      if (product) photo.src = product.image;
+      if (product) photo.src = productImage(product);
       customLabel.hidden = select.value !== 'custom';
       custom.disabled = select.value !== 'custom';
       custom.required = select.value === 'custom';
@@ -168,7 +169,7 @@
     });
     row.append(photo, label, quantityLabel, remove, customLabel);
     rows.append(row);
-    if (candidates.some(p => p.id === productId)) { select.value = productId; photo.src = byId.get(productId).image; }
+    if (candidates.some(p => p.id === productId)) { select.value = productId; photo.src = productImage(byId.get(productId)); }
     refreshBox();
     return select;
   }

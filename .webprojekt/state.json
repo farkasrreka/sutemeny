@@ -40,5 +40,8 @@
   "github_repository": "https://github.com/farkasrreka/sutemeny",
   "public_preview_url": "https://farkasrreka.github.io/sutemeny/",
   "publishing_method": "GitHub Pages / GitHub Actions / generated public directory",
-  "hero_headline": "Egy falat süti Neked is."
+  "hero_headline": "Egy falat süti Neked is.",
+  "catalog_photo_style": "Egységes bézs háttér, középre rendezett sütemények, 4:3 képarány",
+  "standardized_product_photo_count": 14,
+  "wedding_photos_original": true
 }

@@ -81,6 +81,8 @@ def build():
     catalog = json.loads((ROOT / 'assets/kinalat.json').read_text())
     for product in catalog['products']:
         assets.add(resolve_local(product['image'], ROOT))
+        if product.get('originalImage'):
+            assets.add(resolve_local(product['originalImage'], ROOT))
     for photo in catalog.get('weddingGallery', []):
         assets.add(resolve_local(photo['src'], ROOT))
 

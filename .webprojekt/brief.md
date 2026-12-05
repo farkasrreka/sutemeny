@@ -205,6 +205,14 @@ Jelenleg nincs külön meghatározott v2-oldal. Blog, vásárlói fiók, online 
 
 # Működési keretek a további tervezéshez
 
+## Katalógusfotók egységesítése — 2026. december 5.
+
+- A Sütemények menüpont és a kapcsolódó édes, torta és ünnepi aloldalak 14 saját termékfotója közös, világos bézs hátteret és 4:3 képarányt kapott. A fő téma középre rendezett sütemény vagy néhány darabos csoport; a konyhai környezet, dobozok és nagy tálcák kikerülnek a képből.
+- Az AI-val szerkesztett webes változatok külön, az `images/kinalat/egyseges/` mappában vannak. Az eredeti termékfotók és eredeti feltöltések megmaradnak.
+- Az esküvői oldal termékfotói és a valódi esküvő 11 referenciaképe az eredeti változatban marad. A sós sütikhez továbbra sincs saját termékfotó, ezért az egységes bézs hátterű illusztrációk és a jelölésük maradnak.
+- A rendelési űrlap termékválasztója ugyanazokat az egységes képeket használja; az esküvői kategóriából indított űrlap az eredeti fotókat mutatja.
+- Az egységesítés a beépített `image_gen` eszközzel készült. A pontos képenkénti utasítások a `catalog-image-edit-log.json` fájlban szerepelnek. A fotókról szóló tájékoztatás az AI-val szerkesztett saját termékfotókat nevezi meg.
+
 ## Sütiboxok és rendelés
 
 - Fix boxok: adminban szerkeszthető tartalom, fotó, elérhetőség és valós HUF ár. Egyedi box esetén nincs automatikusan kitalált ár.

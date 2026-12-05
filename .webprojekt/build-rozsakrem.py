@@ -23,7 +23,7 @@ def icon(name):
 
 
 def photo_note():
-    return '''<section class="photo-note shell" aria-label="A fényképekről"><h2>Valódi sütik, saját fotók</h2><p>A fényképeken 100%-ban a saját süteményeimet láthatod. Az utómunkához minimális AI-segítséget használtam, főként a háttér vagy a zavaró elemek módosítására.</p></section>'''
+    return '''<section class="photo-note shell" aria-label="A fényképekről"><h2>Valódi sütik, saját fotók</h2><p>A fényképeken a saját készítésű süteményeimet mutatom meg. A katalógus egységes képei saját fotóim AI-val szerkesztett változatai, közös háttérrel és elrendezéssel. Az esküvői fotókat az eredeti környezetükben láthatod.</p></section>'''
 
 
 SYMBOLS = (ROOT / '.webprojekt/fragments/symbols.html').read_text().replace('</defs>', '''
@@ -68,11 +68,18 @@ def order_url(category, kind, product=None):
     return 'rendeles.html?' + urlencode(args)
 
 
+def product_image(product, category):
+    # Az esküvői oldalon az eredeti termékfotók is megmaradnak.
+    if category == 'eskuvo':
+        return product.get('originalImage', product['image'])
+    return product['image']
+
+
 def catalog_page(category):
     key, title, filename, cta, kind, intro = category
     products = [p for p in DATA['products'] if key == 'osszes' or key in p['categories']]
     photos = [p for p in products if not p['illustration']][:2] or products[:1]
-    visual = ''.join(f'<img src="{p["image"]}" alt="{escape(p["name"])}" fetchpriority="high">' for p in photos)
+    visual = ''.join(f'<img src="{product_image(p, key)}" alt="{escape(p["name"])}" fetchpriority="high">' for p in photos)
     wedding = ''
     if key == 'eskuvo' and DATA.get('weddingGallery'):
         gallery = DATA['weddingGallery']
@@ -86,7 +93,8 @@ def catalog_page(category):
         url = order_url(key, product_kind, p)
         badge = '<span class="demo-tag">Látványillusztráció</span>' if p['illustration'] else ''
         note = '<p></p>' if p['illustration'] else ''
-        cards.append(f'''<article class="product-card"><a class="product-photo" href="{escape(url)}" aria-label="{escape(p['name'])} – rendelési űrlap"><img src="{p['image']}" alt="{escape(p['name'])}" class="{'demo-image' if p['illustration'] else ''}" loading="lazy">{badge}</a><h2>{escape(p['name'])}</h2>{note}<a class="textlink" href="{escape(url)}">{'Ezt a tortát szeretném' if product_kind == 'torta' else 'Ezt szeretném rendelni'}</a></article>''')
+        image_class = 'demo-image' if p['illustration'] else 'catalog-shot' if key != 'eskuvo' else ''
+        cards.append(f'''<article class="product-card"><a class="product-photo" href="{escape(url)}" aria-label="{escape(p['name'])} – rendelési űrlap"><img src="{product_image(p, key)}" alt="{escape(p['name'])}" class="{image_class}" width="1200" height="900" loading="lazy">{badge}</a><h2>{escape(p['name'])}</h2>{note}<a class="textlink" href="{escape(url)}">{'Ezt a tortát szeretném' if product_kind == 'torta' else 'Ezt szeretném rendelni'}</a></article>''')
     sparse = ' sparse' if len(products) < 3 else ''
     gallery_link = '<a class="textlink wedding-jump" href="#wedding-reference-title">Megnézem az esküvői desszertasztalt</a>' if wedding else ''
     main = f'''<nav class="breadcrumbs" aria-label="Morzsamenü"><a href="{HOME}">Főoldal</a><span aria-hidden="true">/</span><span>{title}</span></nav>
