@@ -2,11 +2,19 @@
 
 **Állapot:** jóváhagyott tervezési alap — 2026. november 21.
 **Dátum:** 2026. november 21.
-**Utolsó döntés:** Képes kategória-aloldalak, részletes rendelési űrlap és saját esküvői galéria, 2026. november 29.
+**Utolsó döntés:** Új főcím, bemutatkozó cím és szélesebb főoldali képek, 2026. december 5.
 **Projekt:** kézműves süteményes vállalkozás új, magyar nyelvű weboldala.
 **Munkanév:** Vaj & Morzsa — nem végleges márkanév.
 
 Forrás: a hozott `codex_sutemenyes_weboldal_brief_v1.md`, a `suti_weboldal_3_latvanyterv.html`, valamint a tervezési beszélgetés. A felhasználó két döntést rögzített: a két vásárlói kör egyformán fontos; a nyitórész B, osztott elrendezésű legyen. A teljes briefet, benne a tervezői szöveg- és szekciójavaslatokkal, 2026. november 21-én jóváhagyta. A külön megjelölt végleges tartalmak és üzleti adatok továbbra is elkészítendők.
+
+## Főoldali pontosítások (2026. december 5.)
+
+- Véglegesített főcím: **Egy falat süti Neked is.** Ez felváltja a korábbi „Egy falat ünnep.” változatot és lezárja a főcímválasztást.
+- A bemutatkozó blokk címe: **Mindenkinek megvan a maga kedvence**.
+- A Sütiboxok kártya képe az új **Elegáns sütibox válogatott süteményekkel.png** felvétel; webes másolata `images/kinalat/sutibox.jpg`.
+- Az Esküvők és rendezvények kártyán a **R&amp;G(30).jpg** kép szerepel; korábbi webes másolata `images/kinalat/eskuvo-06.jpg`.
+- Mindkét kártyán szélesebb, balra jobban benyúló képrész szükséges. A képek a kártyaszélesség 48%-át kapják, enyhébb íves vágással; a szövegnek és a CTA-knak keskeny képernyőn is olvashatónak kell maradniuk.
 
 ## Kínálati aloldalak, rendelés és saját fotók (2026. november 29.)
 

@@ -33,11 +33,12 @@
     "unnepi-finomsagok.html"
   ],
   "order_page": "rendeles.html",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-05",
   "catalog_confirmed": true,
   "contact_email_temporary": true,
   "wedding_photo_count": 11,
   "github_repository": "https://github.com/farkasrreka/sutemeny",
   "public_preview_url": "https://farkasrreka.github.io/sutemeny/",
-  "publishing_method": "GitHub Pages / GitHub Actions / generated public directory"
+  "publishing_method": "GitHub Pages / GitHub Actions / generated public directory",
+  "hero_headline": "Egy falat süti Neked is."
 }
