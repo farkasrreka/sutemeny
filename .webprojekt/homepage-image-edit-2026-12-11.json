@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-11",
+  "mode": "built-in image_gen",
+  "source": "images/kinalat/egyseges/holabda.jpg",
+  "output": "images/kinalat/egyseges/holabda-negy.jpg",
+  "generatedSource": "/Users/reka/.codex/generated_images/01a2001b-34e9-7392-b5fb-8a43d50d713e/exec-0f4c80b2-de6a-4376-b82f-ba6996417cb5.png",
+  "prompt": "Use case: precise-object-edit. Asset type: bakery homepage category image.\nInput image 1 is the edit target: the real homemade coconut-covered pastries, already photographed on the catalog's pale beige background.\nCreate a close, clean composition containing EXACTLY FOUR of the same pale coconut-covered dome-shaped pastries. Preserve their original handmade dome shape, pale warm white color and fine coconut texture. Do not add chocolate, fillings, garnish or alter the recipe appearance.\nArrange the four pastries in a compact two-by-two grouping, with all four distinct and clearly visible. Match the existing seamless matte light beige background (#f5e7d7), soft upper-left daylight and subtle natural contact shadows. Landscape 4:3 canvas. Center the complete grouping and let it fill approximately 75% of canvas width and 68% of canvas height with comfortable margins all around, so the four pastries fit fully into a small category card.\nNo plate, box, props, text, logo, border or collage. A single finished product photograph. Keep the dessert appearance faithful to the source; change the framing/grouping only."
+}

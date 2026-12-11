@@ -213,6 +213,13 @@ Jelenleg nincs külön meghatározott v2-oldal. Blog, vásárlói fiók, online 
 - A rendelési űrlap termékválasztója ugyanazokat az egységes képeket használja; az esküvői kategóriából indított űrlap az eredeti fotókat mutatja.
 - Az egységesítés a beépített `image_gen` eszközzel készült. A pontos képenkénti utasítások a `catalog-image-edit-log.json` fájlban szerepelnek. A fotókról szóló tájékoztatás az AI-val szerkesztett saját termékfotókat nevezi meg.
 
+## Kezdőoldali képek — 2026. december 11.
+
+- Az Édes sütemények és Torták kategóriaképe is az egységes bézs hátterű változatot használja, teljes témát mutató, 4:3 képarányú keretben. A kategóriafotók ellipszis alakú, levágott képkivágását megszüntettük.
+- Az Ünnepi finomságokhoz négy hólabdát mutató közeli kép készült a meglévő saját fotó szerkesztett változatából. Az új változat külön `images/kinalat/egyseges/holabda-negy.jpg` fájl, a beépített képszerkesztő utasítása a `homepage-image-edit-2026-12-11.json` fájlban van.
+- A Mindenkinek megvan a maga kedvence blokk három egységes bézs hátterű süteményképet mutat: lagzis barack, hólabda és linzerkarika. Mindhárom kép teljes témával és azonos képaránnyal látható; táblagépen egy sorban, szűk mobilon és asztali nézetben egy nagyobb és két kisebb képpel.
+- Az esküvői referenciaképek és az esküvői aloldal változatlanok.
+
 ## Sütiboxok és rendelés
 
 - Fix boxok: adminban szerkeszthető tartalom, fotó, elérhetőség és valós HUF ár. Egyedi box esetén nincs automatikusan kitalált ár.

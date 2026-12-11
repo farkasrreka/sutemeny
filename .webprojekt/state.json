@@ -33,7 +33,7 @@
     "unnepi-finomsagok.html"
   ],
   "order_page": "rendeles.html",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-11",
   "catalog_confirmed": true,
   "contact_email_temporary": true,
   "wedding_photo_count": 11,
@@ -43,5 +43,11 @@
   "hero_headline": "Egy falat süti Neked is.",
   "catalog_photo_style": "Egységes bézs háttér, középre rendezett sütemények, 4:3 képarány",
   "standardized_product_photo_count": 14,
-  "wedding_photos_original": true
+  "wedding_photos_original": true,
+  "homepage_category_images": "Egységes bézs termékfotók, teljes témával; ünnepi kép: négy hólabda",
+  "homepage_atelier_images": [
+    "lagzis-barack",
+    "holabda-negy",
+    "linzer-karika"
+  ]
 }

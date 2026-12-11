@@ -69,3 +69,14 @@ dialog{width:min(510px,calc(100% - 24px));max-height:88dvh;border:1px solid #e3c
 @media(max-width:760px){.own-photos .cupcake{width:61%;height:87%;top:2%;left:2%;border-width:5px}.own-photos .cake{width:65%;height:57%;bottom:4%;right:2%;border-width:5px}.photo-note{margin-top:35px}.photo-note h2{font-size:24px}}
 
 @media(max-width:480px){.occasion h3{font-size:25px}.occasion-content{padding-left:18px}}
+
+/* A kezdőoldali képek teljes témája látszik, közös képaránnyal. */
+.category-previews .cat{padding:14px 8px 18px;gap:12px;align-content:space-between;overflow:hidden}
+.category-previews .cat img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;border-radius:14px;filter:none;background:#f5e7d7}
+.category-previews .cat[data-cat=weddings] img{object-fit:cover}
+.uniform-quilt{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;align-content:center;min-height:0;max-height:none;height:auto;gap:10px}
+.uniform-quilt img{height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;background:#f5e7d7;border-radius:16px}
+.uniform-quilt img:first-child{grid-column:1/-1;grid-row:auto;border-radius:24px}
+.uniform-quilt img:last-child{border-radius:16px}
+@media(max-width:760px){.category-previews .cat{padding:10px 6px 13px;gap:9px}.category-previews .cat img{border-radius:10px}.uniform-quilt{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.uniform-quilt img:first-child{grid-column:auto;border-radius:16px}}
+@media(max-width:480px){.uniform-quilt{grid-template-columns:repeat(2,minmax(0,1fr))}.uniform-quilt img:first-child{grid-column:1/-1;border-radius:20px}}
