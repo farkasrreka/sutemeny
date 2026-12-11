@@ -217,7 +217,7 @@ Jelenleg nincs külön meghatározott v2-oldal. Blog, vásárlói fiók, online 
 
 - Az Édes sütemények és Torták kategóriaképe is az egységes bézs hátterű változatot használja, teljes témát mutató, 4:3 képarányú keretben. A kategóriafotók ellipszis alakú, levágott képkivágását megszüntettük.
 - Az Ünnepi finomságokhoz négy hólabdát mutató közeli kép készült a meglévő saját fotó szerkesztett változatából. Az új változat külön `images/kinalat/egyseges/holabda-negy.jpg` fájl, a beépített képszerkesztő utasítása a `homepage-image-edit-2026-12-11.json` fájlban van.
-- A Mindenkinek megvan a maga kedvence blokk három egységes bézs hátterű süteményképet mutat: lagzis barack, hólabda és linzerkarika. Mindhárom kép teljes témával és azonos képaránnyal látható; táblagépen egy sorban, szűk mobilon és asztali nézetben egy nagyobb és két kisebb képpel.
+- A Mindenkinek megvan a maga kedvence blokk három összehangolt, terített asztalos süteményképet mutat: lagzis barack, négy hólabda és linzerkarika. A képek háttere világos kőfelület, porcelántányér, púderrózsaszín textil és természetes fény. A blokk világos rózsaszín hátteret kap, hogy a fotók elkülönüljenek; a sütik száma és megjelenése a saját forrásképeket követi. Mindhárom kép teljes témával és azonos 4:3 képaránnyal látható; táblagépen egy sorban, szűk mobilon és asztali nézetben egy nagyobb és két kisebb képpel. A külön webes változatok az `images/atelier/` mappában, a beépített képszerkesztő pontos utasításai az `atelier-background-edits-2026-12-11.json` fájlban vannak.
 - Az esküvői referenciaképek és az esküvői aloldal változatlanok.
 
 ## Sütiboxok és rendelés

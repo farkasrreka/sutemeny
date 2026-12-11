@@ -46,8 +46,9 @@
   "wedding_photos_original": true,
   "homepage_category_images": "Egységes bézs termékfotók, teljes témával; ünnepi kép: négy hólabda",
   "homepage_atelier_images": [
-    "lagzis-barack",
-    "holabda-negy",
-    "linzer-karika"
-  ]
+    "images/atelier/lagzis-barack-asztalon.jpg",
+    "images/atelier/holabda-asztalon.jpg",
+    "images/atelier/linzer-asztalon.jpg"
+  ],
+  "homepage_atelier_style": "Terített asztal: porcelántányér, púderrózsaszín textil, világos kőfelület és természetes fény; világos rózsaszín blokk"
 }
